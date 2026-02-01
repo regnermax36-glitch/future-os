@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    MAXREGNEROS - AI-Powered Futuristic Experience
+    Version: 2.0.0 AI Edition | Codename: Quantum
+    Converted: 2026-01-31 19:43:51 | AI Assistant: RegnerAI
+    ================================================================
+    Glassy AIOS UI Enabled | AI Integration Active
+-->
+
+<maxregner_icons_config>
+    <!-- MaxRegner Icon Theme Configuration -->
+    <theme_info>
+        <name>MaxRegner Icons</name>
+        <version>1.0.0</version>
+        <author>MaxRegner Team</author>
+        <description>Modern, clean icons designed for MaxRegner UI</description>
+        <style>modern_minimal</style>
+    </theme_info>
+    
+    <!-- Icon Pack Settings -->
+    <settings>
+        <default_icon_size>48dp</default_icon_size>
+        <adaptive_icons>true</adaptive_icons>
+        <icon_shape>rounded_square</icon_shape>
+        <shadow_enabled>true</shadow_enabled>
+        <animation_enabled>true</animation_enabled>
+        <color_scheme>dynamic</color_scheme>
+    </settings>
+    
+    <!-- System Icons Replacement -->
+    <system_icons>
+        <!-- Core System Icons -->
+        <icon name="ic_settings" package="com.android.settings" drawable="maxregner_settings" />
+        <icon name="ic_launcher" package="com.android.launcher3" drawable="maxregner_launcher" />
+        <icon name="ic_phone" package="com.android.dialer" drawable="maxregner_phone" />
+        <icon name="ic_contacts" package="com.android.contacts" drawable="maxregner_contacts" />
+        <icon name="ic_messages" package="com.android.messaging" drawable="maxregner_messages" />
+        <icon name="ic_camera" package="com.android.camera2" drawable="maxregner_camera" />
+        <icon name="ic_gallery" package="com.android.gallery3d" drawable="maxregner_gallery" />
+        <icon name="ic_music" package="com.android.music" drawable="maxregner_music" />
+        <icon name="ic_video" package="com.android.gallery3d" drawable="maxregner_video" />
+        <icon name="ic_browser" package="com.android.browser" drawable="maxregner_browser" />
+        <icon name="ic_email" package="com.android.email" drawable="maxregner_email" />
+        <icon name="ic_calendar" package="com.android.calendar" drawable="maxregner_calendar" />
+        <icon name="ic_clock" package="com.android.deskclock" drawable="maxregner_clock" />
+        <icon name="ic_calculator" package="com.android.calculator2" drawable="maxregner_calculator" />
+        <icon name="ic_files" package="com.android.documentsui" drawable="maxregner_files" />
+        <icon name="ic_weather" package="com.android.weather" drawable="maxregner_weather" />
+        <icon name="ic_recorder" package="com.android.soundrecorder" drawable="maxregner_recorder" />
+        
+        <!-- Samsung Specific Icons -->
+        <icon name="ic_samsung_health" package="com.sec.android.app.shealth" drawable="maxregner_health" />
+        <icon name="ic_samsung_pay" package="com.samsung.android.spay" drawable="maxregner_pay" />
+        <icon name="ic_samsung_notes" package="com.samsung.android.app.notes" drawable="maxregner_notes" />
+        <icon name="ic_samsung_internet" package="com.sec.android.app.sbrowser" drawable="maxregner_internet" />
+        <icon name="ic_samsung_gallery" package="com.sec.android.gallery3d" drawable="maxregner_gallery_samsung" />
+        <icon name="ic_samsung_music" package="com.sec.android.app.music" drawable="maxregner_music_samsung" />
+        <icon name="ic_samsung_video" package="com.samsung.android.video" drawable="maxregner_video_samsung" />
+        <icon name="ic_samsung_email" package="com.samsung.android.email.provider" drawable="maxregner_email_samsung" />
+        <icon name="ic_samsung_calendar" package="com.samsung.android.calendar" drawable="maxregner_calendar_samsung" />
+        <icon name="ic_samsung_clock" package="com.sec.android.app.clockpackage" drawable="maxregner_clock_samsung" />
+        <icon name="ic_samsung_calculator" package="com.sec.android.app.popupcalculator" drawable="maxregner_calculator_samsung" />
+        <icon name="ic_samsung_myfiles" package="com.sec.android.app.myfiles" drawable="maxregner_myfiles" />
+        <icon name="ic_samsung_weather" package="com.sec.android.daemonapp.ap.weather" drawable="maxregner_weather_samsung" />
+        <icon name="ic_samsung_recorder" package="com.sec.android.app.voicenote" drawable="maxregner_recorder_samsung" />
+        
+        <!-- System UI Icons -->
+        <icon name="ic_wifi" package="com.android.systemui" drawable="maxregner_wifi" />
+        <icon name="ic_bluetooth" package="com.android.systemui" drawable="maxregner_bluetooth" />
+        <icon name="ic_battery" package="com.android.systemui" drawable="maxregner_battery" />
+        <icon name="ic_signal" package="com.android.systemui" drawable="maxregner_signal" />
+        <icon name="ic_notification" package="com.android.systemui" drawable="maxregner_notification" />
+        <icon name="ic_quick_settings" package="com.android.systemui" drawable="maxregner_quick_settings" />
+        <icon name="ic_volume" package="com.android.systemui" drawable="maxregner_volume" />
+        <icon name="ic_brightness" package="com.android.systemui" drawable="maxregner_brightness" />
+        <icon name="ic_flashlight" package="com.android.systemui" drawable="maxregner_flashlight" />
+        <icon name="ic_airplane_mode" package="com.android.systemui" drawable="maxregner_airplane" />
+        <icon name="ic_location" package="com.android.systemui" drawable="maxregner_location" />
+        <icon name="ic_rotation" package="com.android.systemui" drawable="maxregner_rotation" />
+        <icon name="ic_data_saver" package="com.android.systemui" drawable="maxregner_data_saver" />
+        <icon name="ic_hotspot" package="com.android.systemui" drawable="maxregner_hotspot" />
+        <icon name="ic_nfc" package="com.android.systemui" drawable="maxregner_nfc" />
+        
+        <!-- Equalizer Icons -->
+        <icon name="ic_equalizer" package="com.android.music" drawable="maxregner_equalizer_main" />
+        <icon name="ic_bass_boost" package="com.android.music" drawable="maxregner_bass_boost" />
+        <icon name="ic_virtualizer" package="com.android.music" drawable="maxregner_virtualizer" />
+        <icon name="ic_reverb" package="com.android.music" drawable="maxregner_reverb" />
+        <icon name="ic_presets" package="com.android.music" drawable="maxregner_presets" />
+        <icon name="ic_custom_eq" package="com.android.music" drawable="maxregner_custom_eq" />
+    </system_icons>
+    
+    <!-- Icon Categories -->
+    <categories>
+        <category name="communication" color="#4CAF50">
+            <icons>maxregner_phone,maxregner_messages,maxregner_email,maxregner_contacts</icons>
+        </category>
+        <category name="media" color="#FF9800">
+            <icons>maxregner_music,maxregner_video,maxregner_gallery,maxregner_camera</icons>
+        </category>
+        <category name="productivity" color="#2196F3">
+            <icons>maxregner_calendar,maxregner_notes,maxregner_calculator,maxregner_files</icons>
+        </category>
+        <category name="system" color="#9C27B0">
+            <icons>maxregner_settings,maxregner_launcher,maxregner_clock,maxregner_weather</icons>
+        </category>
+        <category name="audio" color="#FF6B35">
+            <icons>maxregner_equalizer_main,maxregner_bass_boost,maxregner_virtualizer,maxregner_reverb</icons>
+        </category>
+    </categories>
+    
+    <!-- Dynamic Theming -->
+    <dynamic_theming>
+        <enabled>true</enabled>
+        <follow_wallpaper>true</follow_wallpaper>
+        <follow_system_accent>true</follow_system_accent>
+        <custom_accent_color>#FF6B35</custom_accent_color>
+        <night_mode_support>true</night_mode_support>
+        <seasonal_themes>true</seasonal_themes>
+    </dynamic_theming>
+    
+    <!-- Animation Settings -->
+    <animations>
+        <icon_launch_animation>scale_bounce</icon_launch_animation>
+        <folder_open_animation>expand_fade</folder_open_animation>
+        <app_install_animation>pulse_glow</app_install_animation>
+        <notification_animation>slide_bounce</notification_animation>
+        <duration>300ms</duration>
+        <interpolator>fast_out_slow_in</interpolator>
+    </animations>
+    
+    <!-- Accessibility -->
+    <accessibility>
+        <high_contrast_mode>true</high_contrast_mode>
+        <large_icons_support>true</large_icons_support>
+        <color_blind_friendly>true</color_blind_friendly>
+        <screen_reader_optimized>true</screen_reader_optimized>
+    </accessibility>
+</maxregner_icons_config>

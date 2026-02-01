@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    MAXREGNEROS - AI-Powered Futuristic Experience
+    Version: 2.0.0 AI Edition | Codename: Quantum
+    Converted: 2026-01-31 19:44:19 | AI Assistant: RegnerAI
+    ================================================================
+    Glassy AIOS UI Enabled | AI Integration Active
+-->
+
+<!-- Glassy AIOS UI Styles - Glassmorphism + AI Theme -->
+<resources>
+    <!-- Base OneUI 9 Theme -->
+    <style name="GlassyAIOS.Theme" parent="@android:style/Theme.DeviceDefault">
+        <item name="android:colorPrimary">@color/primary_color</item>
+        <item name="android:colorPrimaryDark">@color/primary_variant</item>
+        <item name="android:colorAccent">@color/secondary_color</item>
+        <item name="android:colorBackground">@color/background_color</item>
+        <item name="android:colorSurface">@color/surface_color</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:windowBackground">@color/background_color</item>
+        <item name="android:statusBarColor">@color/status_bar_background</item>
+        <item name="android:navigationBarColor">@color/navigation_bar_background</item>
+    </style>
+    
+    <!-- OneUI 9 Card Style -->
+    <style name="GlassyAIOS.Card">
+        <item name="android:background">@color/glassy_aios_card_background</item>
+        <item name="android:elevation">8dp</item>
+        <item name="android:layout_margin">16dp</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:clipToPadding">false</item>
+        <item name="android:clipChildren">false</item>
+    </style>
+    
+    <!-- OneUI 9 Button Styles -->
+    <style name="GlassyAIOS.Button" parent="@android:style/Widget.DeviceDefault.Button">
+        <item name="android:background">@drawable/glassy_aios_button_background</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:elevation">4dp</item>
+        <item name="android:stateListAnimator">@animator/glassy_aios_button_elevation</item>
+    </style>
+    
+    <style name="GlassyAIOS.Button.Primary">
+        <item name="android:background">@drawable/glassy_aios_button_primary</item>
+        <item name="android:textColor">@android:color/white</item>
+    </style>
+    
+    <!-- OneUI 9 Text Styles -->
+    <style name="GlassyAIOS.Text.Headline">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    
+    <style name="GlassyAIOS.Text.Title">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    
+    <style name="GlassyAIOS.Text.Body">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+    
+    <style name="GlassyAIOS.Text.Caption">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+    
+    <!-- OneUI 9 Settings Styles -->
+    <style name="GlassyAIOS.Settings.Category">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/secondary_color</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:layout_marginTop">24dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
+    
+    <style name="GlassyAIOS.Settings.Preference">
+        <item name="android:background">@drawable/glassy_aios_preference_background</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:layout_marginHorizontal">16dp</item>
+        <item name="android:layout_marginVertical">2dp</item>
+    </style>
+    
+    <!-- OneUI 9 Quick Settings -->
+    <style name="GlassyAIOS.QuickSettings.Tile">
+        <item name="android:background">@drawable/glassy_aios_qs_tile_background</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">72dp</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:elevation">2dp</item>
+    </style>
+
+    <!-- Glassy AIOS Glassmorphism Card -->
+    <style name="GlassyAIOS.GlassCard">
+        <item name="android:background">@color/glass_card</item>
+        <item name="android:backgroundTint">@color/glass_background</item>
+        <item name="android:elevation">0dp</item>
+        <item name="android:outlineProvider">background</item>
+        <item name="android:clipToOutline">true</item>
+        <item name="android:layout_margin">12dp</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:backgroundTintMode">src_over</item>
+    </style>
+    
+    <!-- Glassy AIOS Blur Background -->
+    <style name="GlassyAIOS.BlurBackground">
+        <item name="android:background">@color/blur_background</item>
+        <item name="android:backgroundTint">@color/glass_surface</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:windowTranslucentNavigation">true</item>
+    </style>
+    
+    <!-- Glassy AIOS Button - Neon Style -->
+    <style name="GlassyAIOS.Button.Neon" parent="GlassyAIOS.Button">
+        <item name="android:background">@drawable/glassy_aios_button_neon</item>
+        <item name="android:textColor">@color/secondary_color</item>
+        <item name="android:elevation">8dp</item>
+        <item name="android:shadowColor">@color/cyber_glow</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">0</item>
+        <item name="android:shadowRadius">10</item>
+    </style>
+    
+    <!-- Glassy AIOS AI Indicator -->
+    <style name="GlassyAIOS.AI.Indicator">
+        <item name="android:background">@drawable/glassy_aios_indicator</item>
+        <item name="android:textColor">@color/ai_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:gravity">center</item>
+    </style>
+    
+    <!-- Glassy AIOS Quick Settings - Glass Tiles -->
+    <style name="GlassyAIOS.QuickSettings.GlassTile">
+        <item name="android:background">@drawable/glassy_aios_qs_glass_tile</item>
+        <item name="android:backgroundTint">@color/glass_card</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">72dp</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:elevation">0dp</item>
+    </style>
+    
+    <!-- Glassy AIOS Holographic Text -->
+    <style name="GlassyAIOS.Text.Holographic">
+        <item name="android:textColor">@color/secondary_color</item>
+        <item name="android:shadowColor">@color/holo_cyan</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">0</item>
+        <item name="android:shadowRadius">8</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+    </style>
+
+    <!-- ================================================================ -->
+    <!-- MAXREGNEROS AI COMPONENTS - AUTO INJECTED -->
+    <!-- ================================================================ -->
+    
+    <!-- AI Indicator Style -->
+    <style name="MaxRegnerOS.AI.Indicator">
+        <item name="android:background">@drawable/maxregner_ai_indicator</item>
+        <item name="android:textColor">@color/maxregner_ai_listening</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:gravity">center</item>
+    </style>
+    
+    <!-- Glass Card Style -->
+    <style name="MaxRegnerOS.Card.Glass">
+        <item name="android:background">@color/maxregner_glass_dark_70</item>
+        <item name="android:elevation">0dp</item>
+        <item name="android:outlineProvider">background</item>
+    </style>
+    
+    <!-- Neon Button Style -->
+    <style name="MaxRegnerOS.Button.Neon">
+        <item name="android:background">@drawable/maxregner_btn_neon</item>
+        <item name="android:textColor">@color/maxregner_ai_secondary</item>
+        <item name="android:shadowColor">@color/maxregner_holo_cyan</item>
+        <item name="android:shadowRadius">10</item>
+    </style>
+    
+    <!-- Holographic Text -->
+    <style name="MaxRegnerOS.Text.Holographic">
+        <item name="android:textColor">@color/maxregner_holo_cyan</item>
+        <item name="android:shadowColor">@color/maxregner_holo_cyan</item>
+        <item name="android:shadowRadius">8</item>
+    </style>
+    
+</resources>
+

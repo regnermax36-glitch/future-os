@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    MAXREGNEROS - AI-Powered Futuristic Experience
+    Version: 2.0.0 AI Edition | Codename: Quantum
+    Converted: 2026-01-31 19:44:19 | AI Assistant: RegnerAI
+    ================================================================
+    Glassy AIOS UI Enabled | AI Integration Active
+-->
+
+<!--
+    ╔══════════════════════════════════════════════════════════════════╗
+    ║                   MAXREGNEROS UNIFIED STYLES                      ║
+    ║         Complete UI Component Library with Backward Compat        ║
+    ╚══════════════════════════════════════════════════════════════════╝
+-->
+<resources>
+
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- BASE THEMES                                                    -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    
+    <!-- MaxRegnerOS Main Theme (Dark) -->
+    <style name="MaxRegnerOS" parent="@android:style/Theme.DeviceDefault">
+        <!-- Primary Colors -->
+        <item name="android:colorPrimary">@color/maxregner_primary</item>
+        <item name="android:colorPrimaryDark">@color/maxregner_primary_dark</item>
+        <item name="android:colorAccent">@color/maxregner_secondary</item>
+        
+        <!-- Background Colors -->
+        <item name="android:colorBackground">@color/maxregner_background</item>
+        <item name="android:colorForeground">@color/maxregner_on_background</item>
+        
+        <!-- Surface Colors -->
+        <item name="android:colorSurface">@color/maxregner_surface</item>
+        <item name="colorSurfaceVariant">@color/maxregner_surface_variant</item>
+        
+        <!-- Error Colors -->
+        <item name="android:colorError">@color/maxregner_error</item>
+        
+        <!-- Text Colors -->
+        <item name="android:textColorPrimary">@color/text_primary_dark</item>
+        <item name="android:textColorSecondary">@color/text_secondary_dark</item>
+        <item name="android:textColorTertiary">@color/text_tertiary_dark</item>
+        <item name="android:textColorHint">@color/text_hint_dark</item>
+        
+        <!-- Window -->
+        <item name="android:windowBackground">@color/maxregner_background</item>
+        <item name="android:statusBarColor">@color/status_bar_maxregner</item>
+        <item name="android:navigationBarColor">@color/navigation_bar_maxregner</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        
+        <!-- Animation -->
+        <item name="android:windowAnimationStyle">@style/MaxRegnerOS.Animation.Quantum</item>
+        
+        <!-- Attributes -->
+        <item name="maxregnerColorPrimary">@color/maxregner_primary</item>
+        <item name="maxregnerColorSecondary">@color/maxregner_secondary</item>
+        <item name="maxregnerColorAccent">@color/maxregner_tertiary</item>
+        <item name="maxregnerColorSurface">@color/maxregner_surface</item>
+        <item name="maxregnerColorBackground">@color/maxregner_background</item>
+    </style>
+    
+    <!-- MaxRegnerOS Light Theme -->
+    <style name="MaxRegnerOS.Light" parent="@android:style/Theme.DeviceDefault.Light">
+        <item name="android:colorPrimary">@color/maxregner_primary</item>
+        <item name="android:colorPrimaryDark">@color/maxregner_primary_dark</item>
+        <item name="android:colorAccent">@color/maxregner_secondary</item>
+        <item name="android:colorBackground">@color/maxregner_background_light</item>
+        <item name="android:colorSurface">@color/maxregner_surface_light</item>
+        <item name="android:textColorPrimary">@color/text_primary_light</item>
+        <item name="android:textColorSecondary">@color/text_secondary_light</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="maxregnerColorPrimary">@color/maxregner_primary</item>
+        <item name="maxregnerColorSecondary">@color/maxregner_secondary</item>
+        <item name="maxregnerColorSurface">@color/maxregner_surface_light</item>
+        <item name="maxregnerColorBackground">@color/maxregner_background_light</item>
+    </style>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- BUTTON STYLES                                                  -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    
+    <!-- Quantum Button - Primary -->
+    <style name="MaxRegnerOS.Button.Quantum" parent="@android:style/Widget.DeviceDefault.Button">
+        <item name="android:background">@drawable/maxregner_btn_quantum</item>
+        <item name="android:textColor">@color/maxregner_on_primary</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:minHeight">@dimen/button_height_normal</item>
+        <item name="android:minWidth">@dimen/button_min_width</item>
+        <item name="android:paddingHorizontal">@dimen/space_normal</item>
+        <item name="android:stateListAnimator">@animator/maxregner_btn_elevation</item>
+        <item name="android:elevation">@dimen/elevation_normal</item>
+        <item name="android:clipToOutline">true</item>
+    </style>
+    
+    <!-- Quantum Button - Secondary -->
+    <style name="MaxRegnerOS.Button.Quantum.Secondary">
+        <item name="android:background">@drawable/maxregner_btn_quantum_secondary</item>
+        <item name="android:textColor">@color/maxregner_secondary</item>
+    </style>
+    
+    <!-- Neon Button - Glowing Effect -->
+    <style name="MaxRegnerOS.Button.Neon" parent="MaxRegnerOS.Button.Quantum">
+        <item name="android:background">@drawable/maxregner_btn_neon</item>
+        <item name="android:textColor">@color/maxregner_secondary</item>
+        <item name="android:shadowColor">@color/glow_secondary_medium</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">0</item>
+        <item name="android:shadowRadius">@dimen/glow_normal</item>
+    </style>
+    
+    <!-- Holographic Button -->
+    <style name="MaxRegnerOS.Button.Holographic" parent="MaxRegnerOS.Button.Quantum">
+        <item name="android:background">@drawable/maxregner_btn_holo</item>
+        <item name="android:textColor">@color/holo_cyan_bright</item>
+        <item name="android:backgroundTint">@color/holo_cyan_20</item>
+    </style>
+    
+    <!-- Gradient Button -->
+    <style name="MaxRegnerOS.Button.Gradient.Cyber" parent="MaxRegnerOS.Button.Quantum">
+        <item name="android:background">@drawable/maxregner_btn_gradient_cyber</item>
+    </style>
+    
+    <style name="MaxRegnerOS.Button.Gradient.Nebula" parent="MaxRegnerOS.Button.Quantum">
+        <item name="android:background">@drawable/maxregner_btn_gradient_nebula</item>
+    </style>
+    
+    <style name="MaxRegnerOS.Button.Gradient.Solar" parent="MaxRegnerOS.Button.Quantum">
+        <item name="android:background">@drawable/maxregner_btn_gradient_solar</item>
+    </style>
+    
+    <!-- Icon Button -->
+    <style name="MaxRegnerOS.Button.Icon" parent="@android:style/Widget.DeviceDefault.Button.Borderless">
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:minWidth">48dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:tint">@color/maxregner_secondary</item>
+    </style>
+    
+    <!-- Floating Action Button -->
+    <style name="MaxRegnerOS.FAB" parent="@android:style/Widget.DeviceDefault.Button">
+        <item name="android:background">@drawable/maxregner_fab_bg</item>
+        <item name="android:elevation">@dimen/elevation_floating</item>
+        <item name="android:stateListAnimator">@animator/maxregner_fab_elevation</item>
+    </style>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- CARD STYLES                                                    -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    
+    <!-- Standard Card -->
+    <style name="MaxRegnerOS.Card">
+        <item name="android:background">@drawable/maxregner_card_bg</item>
+        <item name="android:elevation">@dimen/elevation_normal</item>
+        <item name="android:layout_margin">@dimen/card_margin</item>
+        <item name="android:padding">@dimen/card_padding</item>
+        <item name="android:clipToPadding">false</item>
+        <item name="android:clipChildren">false</item>
+        <item name="android:outlineProvider">background</item>
+    </style>
+    
+    <!-- Glass Card - Translucent -->
+    <style name="MaxRegnerOS.Card.Glass">
+        <item name="android:background">@drawable/maxregner_card_glass</item>
+        <item name="android:backgroundTint">@color/glass_dark_60</item>
+        <item name="android:elevation">@dimen/elevation_floating</item>
+    </style>
+    
+    <!-- Glass Card Light -->
+    <style name="MaxRegnerOS.Card.Glass.Light">
+        <item name="android:backgroundTint">@color/glass_light_60</item>
+    </style>
+    
+    <!-- Neon Card - Glowing Border -->
+    <style name="MaxRegnerOS.Card.Neon">
+        <item name="android:background">@drawable/maxregner_card_neon</item>
+        <item name="android:elevation">@dimen/elevation_high</item>
+    </style>
+    
+    <!-- Elevated Card -->
+    <style name="MaxRegnerOS.Card.Elevated">
+        <item name="android:background">@drawable/maxregner_card_bg</item>
+        <item name="android:elevation">@dimen/elevation_orbiting</item>
+        <item name="android:translationZ">@dimen/elevation_floating</item>
+    </style>
+    
+    <!-- Holographic Card -->
+    <style name="MaxRegnerOS.Card.Holographic">
+        <item name="android:background">@drawable/maxregner_card_holo</item>
+        <item name="android:backgroundTint">@color/holo_cyan_20</item>
+        <item name="android:elevation">@dimen/elevation_high</item>
+    </style>
+    
+    <!-- Outlined Card -->
+    <style name="MaxRegnerOS.Card.Outlined">
+        <item name="android:background">@drawable/maxregner_card_outlined</item>
+        <item name="android:elevation">@dimen/elevation_ground</item>
+    </style>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- INPUT STYLES                                                   -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    
+    <!-- Quantum Input Field -->
+    <style name="MaxRegnerOS.Input.Quantum" parent="@android:style/Widget.DeviceDefault.EditText">
+        <item name="android:background">@drawable/maxregner_input_quantum</item>
+        <item name="android:textColor">@color/text_primary_dark</item>
+        <item name="android:textColorHint">@color/text_hint_dark</item>
+        <item name="android:padding">@dimen/space_normal</item>
+        <item name="android:textSize">@dimen/text_body</item>
+    </style>
+    
+    <!-- Holographic Input -->
+    <style name="MaxRegnerOS.Input.Holographic">
+        <item name="android:background">@drawable/maxregner_input_holo</item>
+        <item name="android:textColor">@color/holo_cyan_bright</item>
+        <item name="android:textColorHint">@color/holo_cyan_dim</item>
+    </style>
+    
+    <!-- Neon Input -->
+    <style name="MaxRegnerOS.Input.Neon">
+        <item name="android:background">@drawable/maxregner_input_neon</item>
+        <item name="android:textColor">@color/maxregner_secondary</item>
+    </style>
+    
+    <!-- Underline Input -->
+    <style name="MaxRegnerOS.Input.Underline">
+        <item name="android:background">@drawable/maxregner_input_underline</item>
+        <item name="android:padding">@dimen/space_small</item>
+    </style>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- TEXT APPEARANCES                                               -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    
+    <!-- Display Text -->
+    <style name="MaxRegnerOS.Text.Display">
+        <item name="android:textSize">@dimen/text_display</item>
+        <item name="android:textColor">@color/text_primary_dark</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+    
+    <!-- Headline -->
+    <style name="MaxRegnerOS.Text.Headline">
+        <item name="android:textSize">@dimen/text_headline</item>
+        <item name="android:textColor">@color/text_primary_dark</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+    
+    <!-- Title -->
+    <style name="MaxRegnerOS.Text.Title">
+        <item name="android:textSize">@dimen/text_title</item>
+        <item name="android:textColor">@color/text_primary_dark</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    
+    <!-- Subheading -->
+    <style name="MaxRegnerOS.Text.Subheading">
+        <item name="android:textSize">@dimen/text_subheading</item>
+        <item name="android:textColor">@color/text_primary_dark</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    
+    <!-- Body -->
+    <style name="MaxRegnerOS.Text.Body">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/text_primary_dark</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:lineSpacingMultiplier">1.5</item>
+    </style>
+    
+    <!-- Small/Body 2 -->
+    <style name="MaxRegnerOS.Text.Body.Small">
+        <item name="android:textSize">@dimen/text_small</item>
+    </style>
+    
+    <!-- Caption -->
+    <style name="MaxRegnerOS.Text.Caption">
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:textColor">@color/text_secondary_dark</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:letterSpacing">0.025</item>
+    </style>
+    
+    <!-- Micro -->
+    <style name="MaxRegnerOS.Text.Micro">
+        <item name="android:textSize">@dimen/text_micro</item>
+        <item name="android:textColor">@color/text_tertiary_dark</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:letterSpacing">0.04</item>
+    </style>
+    
+    <!-- Holographic Text -->
+    <style name="MaxRegnerOS.Text.Holographic">
+        <item name="android:textColor">@color/holo_cyan_bright</item>
+        <item name="android:shadowColor">@color/holo_cyan_60</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">0</item>
+        <item name="android:shadowRadius">@dimen/glow_normal</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+    </style>
+    
+    <!-- Neon Text -->
+    <style name="MaxRegnerOS.Text.Neon">
+        <item name="android:textColor">@color/maxregner_secondary</item>
+        <item name="android:shadowColor">@color/glow_secondary_medium</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">0</item>
+        <item name="android:shadowRadius">@dimen/glow_medium</item>
+    </style>
+    
+    <!-- Gradient Text -->
+    <style name="MaxRegnerOS.Text.Gradient">
+        <item name="android:fontFamily">sans-serif-bold</item>
+    </style>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- AI COMPONENT STYLES                                            -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    
+    <!-- AI Status Indicator -->
+    <style name="MaxRegnerOS.AI.Indicator">
+        <item name="android:background">@drawable/maxregner_ai_indicator</item>
+        <item name="android:textColor">@color/ai_standby</item>
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:padding">@dimen/space_small</item>
+        <item name="android:gravity">center</item>
+        <item name="android:minWidth">80dp</item>
+    </style>
+    
+    <!-- AI Listening State -->
+    <style name="MaxRegnerOS.AI.Listening">
+        <item name="android:textColor">@color/ai_listening</item>
+        <item name="android:background">@drawable/maxregner_ai_listening</item>
+    </style>
+    
+    <!-- AI Processing State -->
+    <style name="MaxRegnerOS.AI.Processing">
+        <item name="android:textColor">@color/ai_processing</item>
+        <item name="android:background">@drawable/maxregner_ai_processing</item>
+    </style>
+    
+    <!-- AI Thinking State -->
+    <style name="MaxRegnerOS.AI.Thinking">
+        <item name="android:textColor">@color/ai_thinking</item>
+        <item name="android:background">@drawable/maxregner_ai_thinking</item>
+    </style>
+    
+    <!-- AI Response Bubble -->
+    <style name="MaxRegnerOS.AI.Bubble">
+        <item name="android:background">@drawable/maxregner_ai_bubble</item>
+        <item name="android:padding">@dimen/space_normal</item>
+        <item name="android:textColor">@color/text_primary_dark</item>
+        <item name="android:elevation">@dimen/elevation_normal</item>
+    </style>
+    
+    <!-- AI User Bubble -->
+    <style name="MaxRegnerOS.AI.Bubble.User">
+        <item name="android:background">@drawable/maxregner_ai_bubble_user</item>
+        <item name="android:textColor">@color/maxregner_on_primary</item>
+    </style>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- QUICK SETTINGS STYLES                                          -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    
+    <style name="MaxRegnerOS.QS.Tile">
+        <item name="android:background">@drawable/maxregner_qs_tile</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">72dp</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:elevation">@dimen/elevation_normal</item>
+        <item name="android:clipToOutline">true</item>
+    </style>
+    
+    <style name="MaxRegnerOS.QS.Tile.Active">
+        <item name="android:background">@drawable/maxregner_qs_tile_active</item>
+        <item name="android:elevation">@dimen/elevation_high</item>
+    </style>
+    
+    <style name="MaxRegnerOS.QS.Tile.Glass">
+        <item name="android:background">@drawable/maxregner_qs_tile_glass</item>
+        <item name="android:backgroundTint">@color/glass_dark_50</item>
+    </style>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- NAVIGATION STYLES                                              -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    
+    <style name="MaxRegnerOS.NavBar">
+        <item name="android:background">@color/navigation_bar_maxregner</item>
+        <item name="android:elevation">@dimen/elevation_high</item>
+    </style>
+    
+    <style name="MaxRegnerOS.NavItem">
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:padding">@dimen/space_small</item>
+        <item name="android:tint">@color/text_secondary_dark</item>
+    </style>
+    
+    <style name="MaxRegnerOS.NavItem.Active">
+        <item name="android:textColor">@color/maxregner_secondary</item>
+        <item name="android:tint">@color/maxregner_secondary</item>
+    </style>
+    
+    <!-- Bottom Navigation -->
+    <style name="MaxRegnerOS.BottomNav">
+        <item name="android:background">@color/maxregner_surface</item>
+        <item name="android:elevation">@dimen/elevation_high</item>
+        <item name="itemIconTint">@color/maxregner_nav_item_color</item>
+        <item name="itemTextColor">@color/maxregner_nav_item_color</item>
+    </style>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- ANIMATION STYLES                                               -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    
+    <style name="MaxRegnerOS.Animation.Quantum">
+        <item name="android:windowEnterAnimation">@anim/maxregner_enter_quantum</item>
+        <item name="android:windowExitAnimation">@anim/maxregner_exit_quantum</item>
+    </style>
+    
+    <style name="MaxRegnerOS.Animation.Holographic">
+        <item name="android:windowEnterAnimation">@anim/maxregner_enter_holo</item>
+        <item name="android:windowExitAnimation">@anim/maxregner_exit_holo</item>
+    </style>
+    
+    <style name="MaxRegnerOS.Animation.Slide">
+        <item name="android:windowEnterAnimation">@anim/maxregner_slide_in</item>
+        <item name="android:windowExitAnimation">@anim/maxregner_slide_out</item>
+    </style>
+    
+    <style name="MaxRegnerOS.Animation.Fade">
+        <item name="android:windowEnterAnimation">@android:anim/fade_in</item>
+        <item name="android:windowExitAnimation">@android:anim/fade_out</item>
+    </style>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- DIALOG STYLES                                                  -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    
+    <style name="MaxRegnerOS.Dialog" parent="@android:style/Theme.DeviceDefault.Dialog">
+        <item name="android:background">@drawable/maxregner_dialog_bg</item>
+        <item name="android:windowBackground">@drawable/maxregner_dialog_window</item>
+        <item name="android:windowElevation">@dimen/elevation_cosmic</item>
+        <item name="android:windowAnimationStyle">@style/MaxRegnerOS.Animation.Quantum</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.6</item>
+    </style>
+    
+    <style name="MaxRegnerOS.Dialog.Glass">
+        <item name="android:background">@drawable/maxregner_dialog_glass</item>
+        <item name="android:backgroundTint">@color/glass_dark_70</item>
+    </style>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- OVERLAY STYLES                                                 -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    
+    <style name="MaxRegnerOS.Overlay.Dim">
+        <item name="android:background">@color/shadow_deep</item>
+    </style>
+    
+    <style name="MaxRegnerOS.Overlay.Blur">
+        <item name="android:background">@color/blur_dark_50</item>
+    </style>
+    
+    <!-- Toast Style -->
+    <style name="MaxRegnerOS.Toast">
+        <item name="android:background">@drawable/maxregner_toast_bg</item>
+        <item name="android:textColor">@color/text_primary_dark</item>
+        <item name="android:padding">@dimen/space_normal</item>
+        <item name="android:elevation">@dimen/elevation_floating</item>
+    </style>
+    
+    <!-- Snackbar Style -->
+    <style name="MaxRegnerOS.Snackbar">
+        <item name="android:background">@drawable/maxregner_snackbar_bg</item>
+        <item name="android:textColor">@color/text_primary_dark</item>
+        <item name="android:elevation">@dimen/elevation_orbiting</item>
+    </style>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- LIST STYLES                                                    -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    
+    <style name="MaxRegnerOS.ListItem">
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:paddingHorizontal">@dimen/space_normal</item>
+        <item name="android:paddingVertical">@dimen/space_small</item>
+        <item name="android:minHeight">@dimen/list_item_height_normal</item>
+        <item name="android:gravity">center_vertical</item>
+    </style>
+    
+    <style name="MaxRegnerOS.ListItem.Card">
+        <item name="android:background">@drawable/maxregner_listitem_card</item>
+        <item name="android:layout_margin">@dimen/space_small</item>
+        <item name="android:elevation">@dimen/elevation_low</item>
+    </style>
+    
+    <!-- Divider -->
+    <style name="MaxRegnerOS.Divider">
+        <item name="android:background">@color/maxregner_outline</item>
+        <item name="android:layout_height">1dp</item>
+    </style>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- SWITCH & CHECKBOX STYLES                                       -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    
+    <style name="MaxRegnerOS.Switch" parent="@android:style/Widget.DeviceDefault.CompoundButton.Switch">
+        <item name="android:thumb">@drawable/maxregner_switch_thumb</item>
+        <item name="android:track">@drawable/maxregner_switch_track</item>
+    </style>
+    
+    <style name="MaxRegnerOS.Checkbox" parent="@android:style/Widget.DeviceDefault.CompoundButton.CheckBox">
+        <item name="android:button">@drawable/maxregner_checkbox</item>
+    </style>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- SLIDER/SEEKBAR STYLES                                          -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    
+    <style name="MaxRegnerOS.Seekbar" parent="@android:style/Widget.DeviceDefault.SeekBar">
+        <item name="android:progressDrawable">@drawable/maxregner_seekbar_progress</item>
+        <item name="android:thumb">@drawable/maxregner_seekbar_thumb</item>
+    </style>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- PROGRESS INDICATOR STYLES                                      -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    
+    <style name="MaxRegnerOS.Progress.Circular">
+        <item name="android:indeterminateDrawable">@drawable/maxregner_progress_circular</item>
+    </style>
+    
+    <style name="MaxRegnerOS.Progress.Linear">
+        <item name="android:progressDrawable">@drawable/maxregner_progress_linear</item>
+    </style>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- TOOLTIP STYLES                                                 -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    
+    <style name="MaxRegnerOS.Tooltip">
+        <item name="android:background">@drawable/maxregner_tooltip_bg</item>
+        <item name="android:textColor">@color/text_primary_dark</item>
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:padding">@dimen/space_small</item>
+        <item name="android:elevation">@dimen/elevation_floating</item>
+    </style>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- CHIP/TAG STYLES                                                -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    
+    <style name="MaxRegnerOS.Chip">
+        <item name="android:background">@drawable/maxregner_chip_bg</item>
+        <item name="android:textColor">@color/text_secondary_dark</item>
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:paddingHorizontal">@dimen/space_normal</item>
+        <item name="android:paddingVertical">@dimen/space_mini</item>
+    </style>
+    
+    <style name="MaxRegnerOS.Chip.Active">
+        <item name="android:background">@drawable/maxregner_chip_active</item>
+        <item name="android:textColor">@color/maxregner_on_primary</item>
+    </style>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- BACKWARD COMPATIBILITY ALIASES                                 -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    
+    <!-- OneUI 9 Compatibility -->
+    <style name="OneUI9.Theme" parent="MaxRegnerOS"/>
+    <style name="OneUI9.Theme.Light" parent="MaxRegnerOS.Light"/>
+    <style name="OneUI9.Card" parent="MaxRegnerOS.Card"/>
+    <style name="OneUI9.Button" parent="MaxRegnerOS.Button.Quantum"/>
+    <style name="OneUI9.Text.Headline" parent="MaxRegnerOS.Text.Headline"/>
+    <style name="OneUI9.Text.Title" parent="MaxRegnerOS.Text.Title"/>
+    <style name="OneUI9.Text.Body" parent="MaxRegnerOS.Text.Body"/>
+    
+    <!-- Glassy AIOS Compatibility -->
+    <style name="GlassyAIOS.Theme" parent="MaxRegnerOS"/>
+    <style name="GlassyAIOS.Theme.Light" parent="MaxRegnerOS.Light"/>
+    <style name="GlassyAIOS.Card" parent="MaxRegnerOS.Card.Glass"/>
+    <style name="GlassyAIOS.Card.Glass" parent="MaxRegnerOS.Card.Glass"/>
+    <style name="GlassyAIOS.Button" parent="MaxRegnerOS.Button.Neon"/>
+    <style name="GlassyAIOS.Button.Neon" parent="MaxRegnerOS.Button.Neon"/>
+    <style name="GlassyAIOS.Button.Holographic" parent="MaxRegnerOS.Button.Holographic"/>
+    <style name="GlassyAIOS.Text.Holographic" parent="MaxRegnerOS.Text.Holographic"/>
+    <style name="GlassyAIOS.AI.Indicator" parent="MaxRegnerOS.AI.Indicator"/>
+    <style name="GlassyAIOS.QuickSettings.Tile" parent="MaxRegnerOS.QS.Tile"/>
+    <style name="GlassyAIOS.QuickSettings.GlassTile" parent="MaxRegnerOS.QS.Tile.Glass"/>
+    
+    <!-- Standard Android Compatibility -->
+    <style name="MaxRegnerOS.Button" parent="MaxRegnerOS.Button.Quantum"/>
+    <style name="MaxRegnerOS.Card.Compact" parent="MaxRegnerOS.Card"/>
+    <style name="MaxRegnerOS.Card.Outlined" parent="MaxRegnerOS.Card.Outlined"/>
+    <style name="MaxRegnerOS.Input" parent="MaxRegnerOS.Input.Quantum"/>
+    <style name="MaxRegnerOS.Text" parent="MaxRegnerOS.Text.Body"/>
+    <style name="MaxRegnerOS.Text.Small" parent="MaxRegnerOS.Text.Body.Small"/>
+    <style name="MaxRegnerOS.Text.Caption" parent="MaxRegnerOS.Text.Caption"/>
+    <style name="MaxRegnerOS.Dialog" parent="MaxRegnerOS.Dialog"/>
+    
+    <!-- Samsung Compatibility -->
+    <style name="SamsungOneUI.Theme" parent="MaxRegnerOS"/>
+    <style name="SamsungOneUI.Card" parent="MaxRegnerOS.Card"/>
+    
+</resources>

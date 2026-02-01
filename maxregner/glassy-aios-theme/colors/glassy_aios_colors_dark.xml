@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    MAXREGNEROS - AI-Powered Futuristic Experience
+    Version: 2.0.0 AI Edition | Codename: Quantum
+    Converted: 2026-01-31 19:44:19 | AI Assistant: RegnerAI
+    ================================================================
+    Glassy AIOS UI Enabled | AI Integration Active
+-->
+
+<!-- Glassy AIOS UI Color Scheme - Dark Mode -->
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary_color">#BB86FC</color>
+    <color name="primary_variant">#9D46FF</color>
+    <color name="secondary_color">#00E5FF</color>
+    <color name="secondary_variant">#00B8D4</color>
+    
+    <!-- Surface Colors -->
+    <color name="surface_color">#0D1117</color>
+    <color name="surface_variant">#161B22</color>
+    <color name="background_color">#000000</color>
+    <color name="background_variant">#0A0C10</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#F0F6FC</color>
+    <color name="text_secondary">#8B949E</color>
+    <color name="text_hint">#6E7681</color>
+    <color name="text_disabled">#484F58</color>
+    
+    <!-- Accent Colors -->
+    <color name="accent_blue">#58A6FF</color>
+    <color name="accent_green">#81C784</color>
+    <color name="accent_orange">#FFA657</color>
+    <color name="accent_red">#FF7B72</color>
+    
+    <!-- OneUI 9 Specific Colors -->
+    <color name="oneui9_card_background">#1E1E1E</color>
+    <color name="oneui9_card_elevation">#2A2A2A</color>
+    <color name="oneui9_divider">#333333</color>
+    <color name="oneui9_ripple">#BB86FC</color>
+    
+    <!-- Status Bar -->
+    <color name="status_bar_background">#000000</color>
+    <color name="status_bar_text">#FFFFFF</color>
+    
+    <!-- Navigation Bar -->
+    <color name="navigation_bar_background">#000000</color>
+    <color name="navigation_bar_text">#FFFFFF</color>
+    
+    <!-- Quick Settings -->
+    <color name="quick_settings_background">#121212</color>
+    <color name="quick_settings_tile_active">#BB86FC</color>
+    <color name="quick_settings_tile_inactive">#1E1E1E</color>
+
+    <!-- Glassmorphism AIOS Colors -->
+    <color name="ai_primary">#7C4DFF</color>
+    <color name="ai_secondary">#00E5FF</color>
+    <color name="ai_thinking">#FFD600</color>
+    <color name="ai_processing">#FF6D00</color>
+    <color name="ai_success">#76FF03</color>
+    <color name="ai_error">#FF1744</color>
+    <color name="holo_blue">#00E5FF80</color>
+    <color name="holo_purple">#7C4DFF80</color>
+    <color name="holo_cyan">#00B8D480</color>
+    <color name="blur_light">#FFFFFF1A</color>
+    <color name="blur_medium">#FFFFFF33</color>
+    <color name="blur_heavy">#FFFFFF66</color>
+    <color name="blur_dark_light">#0000001A</color>
+    <color name="blur_dark_medium">#00000033</color>
+    <color name="blur_dark_heavy">#00000066</color>
+
+    <!-- ================================================================ -->
+    <!-- MAXREGNEROS GLASSY AIOS COLORS - AUTO INJECTED -->
+    <!-- ================================================================ -->
+    
+    <!-- Glassmorphism Backgrounds -->
+    <color name="maxregner_glass_light_90">#E6FFFFFF</color>
+    <color name="maxregner_glass_light_70">#B3FFFFFF</color>
+    <color name="maxregner_glass_light_50">#80FFFFFF</color>
+    <color name="maxregner_glass_dark_90">#E60A0A0F</color>
+    <color name="maxregner_glass_dark_70">#B30A0A0F</color>
+    <color name="maxregner_glass_dark_50">#800A0A0F</color>
+    
+    <!-- AI Assistant States -->
+    <color name="maxregner_ai_listening">#00E676</color>
+    <color name="maxregner_ai_thinking">#FFD600</color>
+    <color name="maxregner_ai_processing">#00B0FF</color>
+    <color name="maxregner_ai_responding">#7C4DFF</color>
+    <color name="maxregner_ai_learning">#FF3D00</color>
+    
+    <!-- Holographic Colors -->
+    <color name="maxregner_holo_cyan">#00FFFF</color>
+    <color name="maxregner_holo_pink">#FF00FF</color>
+    <color name="maxregner_holo_green">#39FF14</color>
+    <color name="maxregner_holo_purple">#BF00FF</color>
+    <color name="maxregner_holo_orange">#FF6600</color>
+    
+    <!-- Neural Network Colors -->
+    <color name="maxregner_neural_active">#00FFFF</color>
+    <color name="maxregner_neural_inactive">#444455</color>
+    <color name="maxregner_neural_pulse">#76FF03</color>
+    
+</resources>
+

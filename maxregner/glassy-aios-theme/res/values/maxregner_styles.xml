@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    MAXREGNEROS - AI-Powered Futuristic Experience
+    Version: 2.0.0 AI Edition | Codename: Quantum
+    Converted: 2026-01-31 19:44:19 | AI Assistant: RegnerAI
+    ================================================================
+    Glassy AIOS UI Enabled | AI Integration Active
+-->
+
+<!--
+    MaxRegnerOS Style System
+    Futuristic UI Components
+    Version: 1.0.0
+-->
+<resources>
+
+    <!-- ============================================ -->
+    <!-- BASE THEMES                                  -->
+    <!-- ============================================ -->
+    
+    <style name="MaxRegnerOS" parent="@android:style/Theme.DeviceDefault">
+        <item name="android:colorPrimary">@color/maxregner_primary</item>
+        <item name="android:colorPrimaryDark">@color/maxregner_primary_dark</item>
+        <item name="android:colorAccent">@color/maxregner_secondary</item>
+        <item name="android:colorBackground">@color/maxregner_background</item>
+        <item name="android:colorSurface">@color/maxregner_surface</item>
+        <item name="android:colorError">@color/maxregner_error</item>
+        <item name="android:textColorPrimary">@color/maxregner_text_primary</item>
+        <item name="android:textColorSecondary">@color/maxregner_text_secondary</item>
+        <item name="android:windowBackground">@color/maxregner_background</item>
+        <item name="android:statusBarColor">@color/maxregner_dark_surface</item>
+        <item name="android:navigationBarColor">@color/maxregner_dark_surface</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+    
+    <style name="MaxRegnerOS.Light" parent="@android:style/Theme.DeviceDefault.Light">
+        <item name="android:colorPrimary">@color/maxregner_primary</item>
+        <item name="android:colorPrimaryDark">@color/maxregner_primary_dark</item>
+        <item name="android:colorAccent">@color/maxregner_secondary</item>
+        <item name="android:colorBackground">@color/maxregner_light_background</item>
+        <item name="android:colorSurface">@color/maxregner_light_surface</item>
+        <item name="android:textColorPrimary">@color/text_primary_light</item>
+        <item name="android:textColorSecondary">@color/text_secondary_light</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    
+    <!-- ============================================ -->
+    <!-- MAXREGNEROS COMPONENTS                       -->
+    <!-- ============================================ -->
+    
+    <!-- Quantum Button - Primary Action -->
+    <style name="MaxRegnerOS.Button.Quantum" parent="@android:style/Widget.DeviceDefault.Button">
+        <item name="android:background">@drawable/maxregner_btn_quantum</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:minHeight">@dimen/button_height_normal</item>
+        <item name="android:minWidth">@dimen/button_min_width</item>
+        <item name="android:paddingHorizontal">@dimen/space_normal</item>
+        <item name="android:stateListAnimator">@animator/maxregner_btn_elevation</item>
+        <item name="android:elevation">@dimen/elevation_normal</item>
+    </style>
+    
+    <!-- Neon Button - Glowing Effect -->
+    <style name="MaxRegnerOS.Button.Neon" parent="MaxRegnerOS.Button.Quantum">
+        <item name="android:background">@drawable/maxregner_btn_neon</item>
+        <item name="android:textColor">@color/maxregner_secondary</item>
+        <item name="android:shadowColor">@color/glow_secondary</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">0</item>
+        <item name="android:shadowRadius">@dimen/glow_normal</item>
+    </style>
+    
+    <!-- Holographic Button -->
+    <style name="MaxRegnerOS.Button.Holographic" parent="MaxRegnerOS.Button.Quantum">
+        <item name="android:background">@drawable/maxregner_btn_holo</item>
+        <item name="android:textColor">@color/holo_blue_bright</item>
+        <item name="android:backgroundTint">@color/holo_blue_20</item>
+    </style>
+    
+    <!-- ============================================ -->
+    <!-- CARD STYLES                                  -->
+    <!-- ============================================ -->
+    
+    <!-- Standard Card -->
+    <style name="MaxRegnerOS.Card">
+        <item name="android:background">@drawable/maxregner_card_bg</item>
+        <item name="android:elevation">@dimen/elevation_normal</item>
+        <item name="android:layout_margin">@dimen/card_margin</item>
+        <item name="android:padding">@dimen/card_padding</item>
+        <item name="android:clipToPadding">false</item>
+    </style>
+    
+    <!-- Glass Card - Translucent -->
+    <style name="MaxRegnerOS.Card.Glass">
+        <item name="android:background">@drawable/maxregner_card_glass</item>
+        <item name="android:backgroundTint">@color/holo_blue_20</item>
+        <item name="android:elevation">@dimen/elevation_floating</item>
+    </style>
+    
+    <!-- Neon Card - Glowing Border -->
+    <style name="MaxRegnerOS.Card.Neon">
+        <item name="android:background">@drawable/maxregner_card_neon</item>
+        <item name="android:elevation">@dimen/elevation_high</item>
+    </style>
+    
+    <!-- Elevated Card -->
+    <style name="MaxRegnerOS.Card.Elevated">
+        <item name="android:background">@drawable/maxregner_card_bg</item>
+        <item name="android:elevation">@dimen/elevation_orbiting</item>
+        <item name="android:translationZ">@dimen/elevation_floating</item>
+    </style>
+    
+    <!-- ============================================ -->
+    <!-- INPUT STYLES                                 -->
+    <!-- ============================================ -->
+    
+    <!-- Quantum Input Field -->
+    <style name="MaxRegnerOS.Input.Quantum" parent="@android:style/Widget.DeviceDefault.EditText">
+        <item name="android:background">@drawable/maxregner_input_quantum</item>
+        <item name="android:textColor">@color/maxregner_text_primary</item>
+        <item name="android:textColorHint">@color/text_hint_dark</item>
+        <item name="android:padding">@dimen/space_normal</item>
+        <item name="android:textSize">@dimen/text_body</item>
+    </style>
+    
+    <!-- Holographic Input -->
+    <style name="MaxRegnerOS.Input.Holographic">
+        <item name="android:background">@drawable/maxregner_input_holo</item>
+        <item name="android:textColor">@color/holo_blue_bright</item>
+    </style>
+    
+    <!-- ============================================ -->
+    <!-- TEXT APPEARANCES                             -->
+    <!-- ============================================ -->
+    
+    <style name="MaxRegnerOS.Text.Display">
+        <item name="android:textSize">@dimen/text_display</item>
+        <item name="android:textColor">@color/maxregner_text_primary</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+    
+    <style name="MaxRegnerOS.Text.Headline">
+        <item name="android:textSize">@dimen/text_headline</item>
+        <item name="android:textColor">@color/maxregner_text_primary</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+    
+    <style name="MaxRegnerOS.Text.Title">
+        <item name="android:textSize">@dimen/text_title</item>
+        <item name="android:textColor">@color/maxregner_text_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    
+    <style name="MaxRegnerOS.Text.Body">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/maxregner_text_primary</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:lineSpacingMultiplier">1.5</item>
+    </style>
+    
+    <style name="MaxRegnerOS.Text.Caption">
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:textColor">@color/maxregner_text_secondary</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:letterSpacing">0.025</item>
+    </style>
+    
+    <!-- Holographic Text -->
+    <style name="MaxRegnerOS.Text.Holographic">
+        <item name="android:textColor">@color/holo_blue_bright</item>
+        <item name="android:shadowColor">@color/holo_blue_60</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">0</item>
+        <item name="android:shadowRadius">@dimen/glow_normal</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+    </style>
+    
+    <!-- ============================================ -->
+    <!-- AI COMPONENTS                                -->
+    <!-- ============================================ -->
+    
+    <!-- AI Status Indicator -->
+    <style name="MaxRegnerOS.AI.Indicator">
+        <item name="android:background">@drawable/maxregner_ai_indicator</item>
+        <item name="android:textColor">@color/ai_standby</item>
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:padding">@dimen/space_small</item>
+        <item name="android:gravity">center</item>
+    </style>
+    
+    <!-- AI Listening State -->
+    <style name="MaxRegnerOS.AI.Listening">
+        <item name="android:textColor">@color/ai_listening</item>
+        <item name="android:background">@drawable/maxregner_ai_listening</item>
+    </style>
+    
+    <!-- AI Processing State -->
+    <style name="MaxRegnerOS.AI.Processing">
+        <item name="android:textColor">@color/ai_processing</item>
+        <item name="android:background">@drawable/maxregner_ai_processing</item>
+    </style>
+    
+    <!-- AI Response Bubble -->
+    <style name="MaxRegnerOS.AI.Bubble">
+        <item name="android:background">@drawable/maxregner_ai_bubble</item>
+        <item name="android:padding">@dimen/space_normal</item>
+        <item name="android:textColor">@color/maxregner_text_primary</item>
+    </style>
+    
+    <!-- ============================================ -->
+    <!-- QUICK SETTINGS                               -->
+    <!-- ============================================ -->
+    
+    <style name="MaxRegnerOS.QS.Tile">
+        <item name="android:background">@drawable/maxregner_qs_tile</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">72dp</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:elevation">@dimen/elevation_normal</item>
+    </style>
+    
+    <style name="MaxRegnerOS.QS.Tile.Active">
+        <item name="android:background">@drawable/maxregner_qs_tile_active</item>
+        <item name="android:elevation">@dimen/elevation_high</item>
+    </style>
+    
+    <!-- ============================================ -->
+    <!-- NAVIGATION                                   -->
+    <!-- ============================================ -->
+    
+    <style name="MaxRegnerOS.NavBar">
+        <item name="android:background">@color/maxregner_dark_surface</item>
+        <item name="android:elevation">@dimen/elevation_high</item>
+    </style>
+    
+    <style name="MaxRegnerOS.NavItem">
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:padding">@dimen/space_small</item>
+    </style>
+    
+    <style name="MaxRegnerOS.NavItem.Active">
+        <item name="android:textColor">@color/maxregner_secondary</item>
+        <item name="android:drawableTint">@color/maxregner_secondary</item>
+    </style>
+    
+    <!-- ============================================ -->
+    <!-- ANIMATION STYLES                             -->
+    <!-- ============================================ -->
+    
+    <style name="MaxRegnerOS.Animation.Quantum">
+        <item name="android:windowEnterAnimation">@anim/maxregner_enter_quantum</item>
+        <item name="android:windowExitAnimation">@anim/maxregner_exit_quantum</item>
+    </style>
+    
+    <style name="MaxRegnerOS.Animation.Holographic">
+        <item name="android:windowEnterAnimation">@anim/maxregner_enter_holo</item>
+        <item name="android:windowExitAnimation">@anim/maxregner_exit_holo</item>
+    </style>
+    
+    <!-- ============================================ -->
+    <!-- DIALOG STYLES                                -->
+    <!-- ============================================ -->
+    
+    <style name="MaxRegnerOS.Dialog" parent="@android:style/Theme.DeviceDefault.Dialog">
+        <item name="android:background">@drawable/maxregner_dialog_bg</item>
+        <item name="android:windowBackground">@drawable/maxregner_dialog_window</item>
+        <item name="android:windowElevation">@dimen/elevation_cosmic</item>
+        <item name="android:windowAnimationStyle">@style/MaxRegnerOS.Animation.Quantum</item>
+    </style>
+    
+    <!-- ============================================ -->
+    <!-- OVERLAY STYLES                               -->
+    <!-- ============================================ -->
+    
+    <style name="MaxRegnerOS.Overlay.Dim">
+        <item name="android:background">@color/shadow_deep</item>
+    </style>
+    
+    <style name="MaxRegnerOS.Overlay.Blur">
+        <item name="android:background">@color/holo_blue_20</item>
+    </style>
+    
+    <!-- ============================================ -->
+    <!-- COMPATIBILITY ALIASES                        -->
+    <!-- ============================================ -->
+    
+    <style name="MaxRegnerOS.Button" parent="MaxRegnerOS.Button.Quantum"/>
+    <style name="MaxRegnerOS.Card.Compact" parent="MaxRegnerOS.Card"/>
+    <style name="MaxRegnerOS.Input" parent="MaxRegnerOS.Input.Quantum"/>
+    
+</resources>

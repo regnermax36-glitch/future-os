@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    MAXREGNEROS - AI-Powered Futuristic Experience
+    Version: 2.0.0 AI Edition | Codename: Quantum
+    Converted: 2026-01-31 19:44:19 | AI Assistant: RegnerAI
+    ================================================================
+    Glassy AIOS UI Enabled | AI Integration Active
+-->
+
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/maxregner_primary_light">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/maxregner_dark_card"/>
+            <corners android:radius="@dimen/corner_medium"/>
+        </shape>
+    </item>
+</ripple>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    MAXREGNEROS - AI-Powered Futuristic Experience
+    Version: 2.0.0 AI Edition | Codename: Quantum
+    Converted: 2026-01-31 19:44:19 | AI Assistant: RegnerAI
+    ================================================================
+    Glassy AIOS UI Enabled | AI Integration Active
+-->
+
+<compat-config>
+    <alias from="oneui_theme" to="maxregner_theme"/>
+    <alias from="glassy_aios" to="maxregneros"/>
+    <color-mapping>
+        <map from="primary_color" to="maxregner_primary"/>
+        <map from="secondary_color" to="maxregner_secondary"/>
+    </color-mapping>
+</compat-config>

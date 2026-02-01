@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    MAXREGNEROS - AI-Powered Futuristic Experience
+    Version: 2.0.0 AI Edition | Codename: Quantum
+    Converted: 2026-01-31 19:44:19 | AI Assistant: RegnerAI
+    ================================================================
+    Glassy AIOS UI Enabled | AI Integration Active
+-->
+
+<!--
+    MaxRegnerOS Color System
+    Futuristic AI-Powered Operating System Theme
+    Version: 1.0.0
+    Compatibility: Android 14+
+-->
+<resources>
+    <!-- ============================================ -->
+    <!-- MAXREGNEROS BRAND COLORS                      -->
+    <!-- ============================================ -->
+    <color name="maxregner_primary">#6200EA</color>
+    <color name="maxregner_primary_dark">#3D00B7</color>
+    <color name="maxregner_primary_light">#9D46FF</color>
+    <color name="maxregner_secondary">#00B0FF</color>
+    <color name="maxregner_secondary_dark">#0081CB</color>
+    <color name="maxregner_secondary_light">#69E2FF</color>
+    <color name="maxregner_accent">#FF3D00</color>
+    <color name="maxregner_accent_dark">#C23000</color>
+    <color name="maxregner_accent_light">#FF7539</color>
+    
+    <!-- ============================================ -->
+    <!-- SYSTEM STATUS COLORS                         -->
+    <!-- ============================================ -->
+    <color name="maxregner_success">#00E676</color>
+    <color name="maxregner_success_dark">#00B248</color>
+    <color name="maxregner_warning">#FFD600</color>
+    <color name="maxregner_warning_dark">#C7A500</color>
+    <color name="maxregner_error">#FF1744</color>
+    <color name="maxregner_error_dark">#C4001D</color>
+    <color name="maxregner_info">#2979FF</color>
+    <color name="maxregner_info_dark">#004EC3</color>
+    
+    <!-- ============================================ -->
+    <!-- GRADIENT DEFINITIONS                         -->
+    <!-- ============================================ -->
+    <color name="gradient_cyber_start">#00F260</color>
+    <color name="gradient_cyber_end">#0575E6</color>
+    <color name="gradient_nebula_start">#8E2DE2</color>
+    <color name="gradient_nebula_end">#4A00E0</color>
+    <color name="gradient_solar_start">#F37335</color>
+    <color name="gradient_solar_end">#FDC830</color>
+    <color name="gradient_quantum_start">#00C9FF</color>
+    <color name="gradient_quantum_end">#92FE9D</color>
+    <color name="gradient_plasma_start">#FF00CC</color>
+    <color name="gradient_plasma_end">#333399</color>
+    <color name="gradient_void_start">#000000</color>
+    <color name="gradient_void_end">#434343</color>
+    
+    <!-- ============================================ -->
+    <!-- HOLOGRAPHIC DISPLAY COLORS                   -->
+    <!-- ============================================ -->
+    <color name="holo_blue_bright">#00FFFF</color>
+    <color name="holo_blue_dim">#008B8B</color>
+    <color name="holo_pink_bright">#FF00FF</color>
+    <color name="holo_pink_dim">#8B008B</color>
+    <color name="holo_green_bright">#39FF14</color>
+    <color name="holo_green_dim">#006400</color>
+    <color name="holo_orange_bright">#FF6600</color>
+    <color name="holo_orange_dim">#8B4500</color>
+    <color name="holo_purple_bright">#BF00FF</color>
+    <color name="holo_purple_dim">#4B0082</color>
+    
+    <!-- Alpha variants for holographic effects -->
+    <color name="holo_blue_80">#CC00FFFF</color>
+    <color name="holo_blue_60">#9900FFFF</color>
+    <color name="holo_blue_40">#6600FFFF</color>
+    <color name="holo_blue_20">#3300FFFF</color>
+    <color name="holo_pink_80">#CCFF00FF</color>
+    <color name="holo_pink_60">#99FF00FF</color>
+    <color name="holo_pink_40">#66FF00FF</color>
+    <color name="holo_pink_20">#33FF00FF</color>
+    
+    <!-- ============================================ -->
+    <!-- ENERGY SYSTEM COLORS                         -->
+    <!-- ============================================ -->
+    <color name="energy_critical">#FF0000</color>
+    <color name="energy_low">#FF3333</color>
+    <color name="energy_medium">#FFAA00</color>
+    <color name="energy_good">#AAFF00</color>
+    <color name="energy_high">#33FF33</color>
+    <color name="energy_max">#00FFFF</color>
+    <color name="energy_overdrive">#FFFFFF</color>
+    
+    <!-- ============================================ -->
+    <!-- QUANTUM UI COLORS                            -->
+    <!-- ============================================ -->
+    <color name="quantum_superposition">#7C4DFF</color>
+    <color name="quantum_entangled">#00E5FF</color>
+    <color name="quantum_collapsed">#FF1744</color>
+    <color name="quantum_wave">#76FF03</color>
+    <color name="quantum_particle">#FFD600</color>
+    
+    <!-- ============================================ -->
+    <!-- MAXREGNEROS DARK THEME                       -->
+    <!-- ============================================ -->
+    <color name="maxregner_dark_background">#0A0A0F</color>
+    <color name="maxregner_dark_surface">#12121A</color>
+    <color name="maxregner_dark_elevated">#1A1A24</color>
+    <color name="maxregner_dark_card">#222230</color>
+    <color name="maxregner_dark_dialog">#2A2A3C</color>
+    <color name="maxregner_dark_divider">#3A3A50</color>
+    
+    <!-- ============================================ -->
+    <!-- MAXREGNEROS LIGHT THEME                      -->
+    <!-- ============================================ -->
+    <color name="maxregner_light_background">#FAFAFF</color>
+    <color name="maxregner_light_surface">#F0F0F8</color>
+    <color name="maxregner_light_elevated">#E8E8F0</color>
+    <color name="maxregner_light_card">#FFFFFF</color>
+    <color name="maxregner_light_dialog">#FFFFFF</color>
+    <color name="maxregner_light_divider">#E0E0E8</color>
+    
+    <!-- ============================================ -->
+    <!-- TEXT COLORS                                  -->
+    <!-- ============================================ -->
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_dark">#B0B0C0</color>
+    <color name="text_tertiary_dark">#707080</color>
+    <color name="text_disabled_dark">#505060</color>
+    <color name="text_hint_dark">#404050</color>
+    
+    <color name="text_primary_light">#1A1A2E</color>
+    <color name="text_secondary_light">#4A4A5E</color>
+    <color name="text_tertiary_light">#7A7A8E</color>
+    <color name="text_disabled_light">#AAAAAE</color>
+    <color name="text_hint_light">#BABAC0</color>
+    
+    <!-- ============================================ -->
+    <!-- GLOW AND SHADOW EFFECTS                      -->
+    <!-- ============================================ -->
+    <color name="glow_primary">#66200EA66</color>
+    <color name="glow_secondary">#6600B0FF66</color>
+    <color name="glow_accent">#66FF3D0066</color>
+    <color name="glow_success">#6600E67666</color>
+    <color name="glow_error">#66FF174466</color>
+    
+    <color name="shadow_deep">#CC000000</color>
+    <color name="shadow_medium">#66000000</color>
+    <color name="shadow_light">#33000000</color>
+    <color name="shadow_glow">#1AFFFFFF</color>
+    
+    <!-- ============================================ -->
+    <!-- AI ASSISTANT COLORS                          -->
+    <!-- ============================================ -->
+    <color name="ai_listening">#00E676</color>
+    <color name="ai_thinking">#FFD600</color>
+    <color name="ai_processing">#00B0FF</color>
+    <color name="ai_responding">#9D46FF</color>
+    <color name="ai_learning">#FF3D00</color>
+    <color name="ai_standby">#707080</color>
+    
+    <!-- ============================================ -->
+    <!-- NEURAL NETWORK VISUALIZATION                 -->
+    <!-- ============================================ -->
+    <color name="neural_node_active">#00FFFF</color>
+    <color name="neural_node_inactive">#444455</color>
+    <color name="neural_connection_strong">#00FFFF</color>
+    <color name="neural_connection_weak">#008B8B</color>
+    <color name="neural_pulse">#76FF03</color>
+    
+    <!-- ============================================ -->
+    <!-- COMPATIBILITY ALIASES                        -->
+    <!-- ============================================ -->
+    <color name="maxregner_background">@color/maxregner_dark_background</color>
+    <color name="maxregner_surface">@color/maxregner_dark_surface</color>
+    <color name="maxregner_text_primary">@color/text_primary_dark</color>
+    <color name="maxregner_text_secondary">@color/text_secondary_dark</color>
+    
+
+    <!-- ================================================================ -->
+    <!-- MAXREGNEROS GLASSY AIOS COLORS - AUTO INJECTED -->
+    <!-- ================================================================ -->
+    
+    <!-- Glassmorphism Backgrounds -->
+    <color name="maxregner_glass_light_90">#E6FFFFFF</color>
+    <color name="maxregner_glass_light_70">#B3FFFFFF</color>
+    <color name="maxregner_glass_light_50">#80FFFFFF</color>
+    <color name="maxregner_glass_dark_90">#E60A0A0F</color>
+    <color name="maxregner_glass_dark_70">#B30A0A0F</color>
+    <color name="maxregner_glass_dark_50">#800A0A0F</color>
+    
+    <!-- AI Assistant States -->
+    <color name="maxregner_ai_listening">#00E676</color>
+    <color name="maxregner_ai_thinking">#FFD600</color>
+    <color name="maxregner_ai_processing">#00B0FF</color>
+    <color name="maxregner_ai_responding">#7C4DFF</color>
+    <color name="maxregner_ai_learning">#FF3D00</color>
+    
+    <!-- Holographic Colors -->
+    <color name="maxregner_holo_cyan">#00FFFF</color>
+    <color name="maxregner_holo_pink">#FF00FF</color>
+    <color name="maxregner_holo_green">#39FF14</color>
+    <color name="maxregner_holo_purple">#BF00FF</color>
+    <color name="maxregner_holo_orange">#FF6600</color>
+    
+    <!-- Neural Network Colors -->
+    <color name="maxregner_neural_active">#00FFFF</color>
+    <color name="maxregner_neural_inactive">#444455</color>
+    <color name="maxregner_neural_pulse">#76FF03</color>
+    
+</resources>

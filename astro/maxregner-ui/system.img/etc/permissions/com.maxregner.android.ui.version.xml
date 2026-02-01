@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    MAXREGNEROS - AI-Powered Futuristic Experience
+    Version: 2.0.0 AI Edition | Codename: Quantum
+    Converted: 2026-01-31 19:43:51 | AI Assistant: RegnerAI
+    ================================================================
+    Glassy AIOS UI Enabled | AI Integration Active
+-->
+
+<permissions>
+  <!-- MaxRegner UI Version Features -->
+  <feature name="com.maxregner.android.ui.version.10000" />
+  <feature name="com.maxregner.android.ui.version.10100" />
+  <feature name="com.maxregner.android.ui.version.10200" />
+  <feature name="com.maxregner.android.ui.version.10500" />
+  
+  <!-- MaxRegner Equalizer Features -->
+  <feature name="com.maxregner.android.equalizer.version.10000" />
+  <feature name="com.maxregner.android.equalizer.advanced" />
+  <feature name="com.maxregner.android.equalizer.presets" />
+  <feature name="com.maxregner.android.equalizer.custom" />
+  
+  <!-- MaxRegner OOBE Features -->
+  <feature name="com.maxregner.android.oobe.version.10000" />
+  <feature name="com.maxregner.android.oobe.customization" />
+  <feature name="com.maxregner.android.oobe.branding" />
+  
+  <!-- MaxRegner Icon Pack Features -->
+  <feature name="com.maxregner.android.icons.version.10000" />
+  <feature name="com.maxregner.android.icons.system" />
+  <feature name="com.maxregner.android.icons.apps" />
+  <feature name="com.maxregner.android.icons.settings" />
+  
+  <!-- MaxRegner System UI Features -->
+  <feature name="com.maxregner.android.systemui.version.10000" />
+  <feature name="com.maxregner.android.systemui.statusbar" />
+  <feature name="com.maxregner.android.systemui.navbar" />
+  <feature name="com.maxregner.android.systemui.quicksettings" />
+  <feature name="com.maxregner.android.systemui.lockscreen" />
+  <feature name="com.maxregner.android.systemui.notifications" />
+  
+  <!-- MaxRegner Launcher Features -->
+  <feature name="com.maxregner.android.launcher.version.10000" />
+  <feature name="com.maxregner.android.launcher.customization" />
+  <feature name="com.maxregner.android.launcher.themes" />
+  
+  <!-- MaxRegner Settings Features -->
+  <feature name="com.maxregner.android.settings.version.10000" />
+  <feature name="com.maxregner.android.settings.advanced" />
+  <feature name="com.maxregner.android.settings.customization" />
+  
+  <!-- Override Samsung OneUI Features -->
+  <feature name="com.samsung.android.oneui.override.maxregner" />
+</permissions>

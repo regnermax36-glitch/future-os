@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    MAXREGNEROS - AI-Powered Futuristic Experience
+    Version: 2.0.0 AI Edition | Codename: Quantum
+    Converted: 2026-01-31 19:43:51 | AI Assistant: RegnerAI
+    ================================================================
+    Glassy AIOS UI Enabled | AI Integration Active
+-->
+
+<maxregner_oobe_config>
+    <!-- MaxRegner OOBE Branding -->
+    <branding>
+        <name>MaxRegner</name>
+        <version>1.0.0</version>
+        <welcome_title>Welcome to MaxRegner</welcome_title>
+        <welcome_subtitle>Experience the future of mobile UI</welcome_subtitle>
+        <setup_complete_title>MaxRegner Setup Complete</setup_complete_title>
+        <setup_complete_subtitle>Your device is ready with MaxRegner UI</setup_complete_subtitle>
+    </branding>
+    
+    <!-- OOBE Theme Configuration -->
+    <theme>
+        <primary_color>#FF6B35</primary_color>
+        <secondary_color>#004E89</secondary_color>
+        <accent_color>#1A659E</accent_color>
+        <background_color>#F7F9FB</background_color>
+        <text_color>#2C3E50</text_color>
+        <button_color>#FF6B35</button_color>
+        <button_text_color>#FFFFFF</button_text_color>
+    </theme>
+    
+    <!-- OOBE Steps Configuration -->
+    <steps>
+        <step id="welcome" enabled="true">
+            <title>Welcome to MaxRegner</title>
+            <description>Let's set up your MaxRegner experience</description>
+            <icon>maxregner_welcome</icon>
+        </step>
+        
+        <step id="language" enabled="true">
+            <title>Choose Your Language</title>
+            <description>Select your preferred language for MaxRegner UI</description>
+            <icon>maxregner_language</icon>
+        </step>
+        
+        <step id="wifi" enabled="true">
+            <title>Connect to Wi-Fi</title>
+            <description>Connect to the internet to get the latest MaxRegner features</description>
+            <icon>maxregner_wifi</icon>
+        </step>
+        
+        <step id="account" enabled="true">
+            <title>MaxRegner Account</title>
+            <description>Sign in or create a MaxRegner account for personalization</description>
+            <icon>maxregner_account</icon>
+        </step>
+        
+        <step id="privacy" enabled="true">
+            <title>Privacy Settings</title>
+            <description>Configure your privacy preferences for MaxRegner services</description>
+            <icon>maxregner_privacy</icon>
+        </step>
+        
+        <step id="customization" enabled="true">
+            <title>Customize MaxRegner</title>
+            <description>Choose your preferred MaxRegner theme and layout</description>
+            <icon>maxregner_customize</icon>
+        </step>
+        
+        <step id="equalizer" enabled="true">
+            <title>MaxRegner Equalizer</title>
+            <description>Set up your audio preferences with MaxRegner Equalizer</description>
+            <icon>maxregner_equalizer</icon>
+        </step>
+        
+        <step id="apps" enabled="true">
+            <title>Essential Apps</title>
+            <description>Install recommended MaxRegner apps and services</description>
+            <icon>maxregner_apps</icon>
+        </step>
+        
+        <step id="backup" enabled="true">
+            <title>Backup & Restore</title>
+            <description>Set up MaxRegner Cloud backup for your data</description>
+            <icon>maxregner_backup</icon>
+        </step>
+        
+        <step id="complete" enabled="true">
+            <title>Setup Complete</title>
+            <description>Welcome to your new MaxRegner experience!</description>
+            <icon>maxregner_complete</icon>
+        </step>
+    </steps>
+    
+    <!-- OOBE Features -->
+    <features>
+        <feature name="maxregner_branding" enabled="true" />
+        <feature name="custom_animations" enabled="true" />
+        <feature name="voice_assistant_setup" enabled="true" />
+        <feature name="biometric_setup" enabled="true" />
+        <feature name="smart_suggestions" enabled="true" />
+        <feature name="accessibility_setup" enabled="true" />
+        <feature name="parental_controls" enabled="true" />
+        <feature name="developer_options" enabled="false" />
+    </features>
+    
+    <!-- Skip Options -->
+    <skip_options>
+        <allow_skip_wifi>true</allow_skip_wifi>
+        <allow_skip_account>true</allow_skip_account>
+        <allow_skip_backup>true</allow_skip_backup>
+        <allow_skip_apps>true</allow_skip_apps>
+        <allow_skip_customization>false</allow_skip_customization>
+        <allow_skip_equalizer>true</allow_skip_equalizer>
+    </skip_options>
+    
+    <!-- Analytics -->
+    <analytics>
+        <track_setup_completion>true</track_setup_completion>
+        <track_feature_usage>true</track_feature_usage>
+        <track_customization_choices>true</track_customization_choices>
+        <anonymous_data_collection>true</anonymous_data_collection>
+    </analytics>
+</maxregner_oobe_config>

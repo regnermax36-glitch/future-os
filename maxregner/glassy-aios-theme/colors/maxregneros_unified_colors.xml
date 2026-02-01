@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    MAXREGNEROS - AI-Powered Futuristic Experience
+    Version: 2.0.0 AI Edition | Codename: Quantum
+    Converted: 2026-01-31 19:44:19 | AI Assistant: RegnerAI
+    ================================================================
+    Glassy AIOS UI Enabled | AI Integration Active
+-->
+
+<!--
+    ╔══════════════════════════════════════════════════════════════════╗
+    ║                    MAXREGNEROS UNIFIED COLORS                     ║
+    ║         Futuristic AI-Powered Operating System Theme             ║
+    ║              Version: 1.0.0 Quantum Edition                       ║
+    ╚══════════════════════════════════════════════════════════════════╝
+    
+    This file unifies Glassy AIOS, OneUI 9, and MaxRegnerOS themes
+    with full backward compatibility and futuristic enhancements.
+-->
+<resources>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- MAXREGNEROS BRAND IDENTITY                                     -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    
+    <!-- Primary Brand Colors -->
+    <color name="maxregner_primary">#6200EA</color>
+    <color name="maxregner_primary_dark">#3D00B7</color>
+    <color name="maxregner_primary_light">#9D46FF</color>
+    <color name="maxregner_on_primary">#FFFFFF</color>
+    
+    <!-- Secondary Brand Colors -->
+    <color name="maxregner_secondary">#00B0FF</color>
+    <color name="maxregner_secondary_dark">#0081CB</color>
+    <color name="maxregner_secondary_light">#69E2FF</color>
+    <color name="maxregner_on_secondary">#000000</color>
+    
+    <!-- Tertiary/Accent Colors -->
+    <color name="maxregner_tertiary">#FF3D00</color>
+    <color name="maxregner_tertiary_dark">#C23000</color>
+    <color name="maxregner_tertiary_light">#FF7539</color>
+    <color name="maxregner_on_tertiary">#FFFFFF</color>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- SYSTEM STATUS COLORS (Energy States)                           -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <color name="maxregner_success">#00E676</color>
+    <color name="maxregner_success_container">#00B248</color>
+    <color name="maxregner_on_success">#000000</color>
+    
+    <color name="maxregner_warning">#FFD600</color>
+    <color name="maxregner_warning_container">#C7A500</color>
+    <color name="maxregner_on_warning">#000000</color>
+    
+    <color name="maxregner_error">#FF1744</color>
+    <color name="maxregner_error_container">#C4001D</color>
+    <color name="maxregner_on_error">#FFFFFF</color>
+    
+    <color name="maxregner_info">#2979FF</color>
+    <color name="maxregner_info_container">#004EC3</color>
+    <color name="maxregner_on_info">#FFFFFF</color>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- SURFACE COLORS (Dark Theme - Default)                          -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <color name="maxregner_background">#0A0A0F</color>
+    <color name="maxregner_on_background">#F0F0F5</color>
+    
+    <color name="maxregner_surface">#12121A</color>
+    <color name="maxregner_surface_variant">#1A1A24</color>
+    <color name="maxregner_surface_elevated">#222230</color>
+    <color name="maxregner_on_surface">#F0F0F5</color>
+    <color name="maxregner_on_surface_variant">#B0B0C0</color>
+    
+    <color name="maxregner_outline">#3A3A50</color>
+    <color name="maxregner_outline_variant">#2A2A3C</color>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- SURFACE COLORS (Light Theme)                                   -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <color name="maxregner_background_light">#FAFAFF</color>
+    <color name="maxregner_on_background_light">#1A1A2E</color>
+    
+    <color name="maxregner_surface_light">#FFFFFF</color>
+    <color name="maxregner_surface_variant_light">#F0F0F8</color>
+    <color name="maxregner_surface_elevated_light">#E8E8F0</color>
+    <color name="maxregner_on_surface_light">#1A1A2E</color>
+    <color name="maxregner_on_surface_variant_light">#4A4A5E</color>
+    
+    <color name="maxregner_outline_light">#E0E0E8</color>
+    <color name="maxregner_outline_variant_light">#D0D0D8</color>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- GRADIENT DEFINITIONS (Cyberpunk/Futuristic)                    -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    
+    <!-- Cyber Gradient - Green to Blue -->
+    <color name="gradient_cyber_start">#00F260</color>
+    <color name="gradient_cyber_center">#0575E6</color>
+    <color name="gradient_cyber_end">#00C6FF</color>
+    
+    <!-- Nebula Gradient - Purple to Violet -->
+    <color name="gradient_nebula_start">#8E2DE2</color>
+    <color name="gradient_nebula_center">#4A00E0</color>
+    <color name="gradient_nebula_end">#1A0033</color>
+    
+    <!-- Solar Gradient - Orange to Gold -->
+    <color name="gradient_solar_start">#F37335</color>
+    <color name="gradient_solar_center">#FDC830</color>
+    <color name="gradient_solar_end">#FFF5C3</color>
+    
+    <!-- Quantum Gradient - Cyan to Mint -->
+    <color name="gradient_quantum_start">#00C9FF</color>
+    <color name="gradient_quantum_center">#92FE9D</color>
+    <color name="gradient_quantum_end">#00FF87</color>
+    
+    <!-- Plasma Gradient - Pink to Purple -->
+    <color name="gradient_plasma_start">#FF00CC</color>
+    <color name="gradient_plasma_center">#AA00FF</color>
+    <color name="gradient_plasma_end">#333399</color>
+    
+    <!-- Void Gradient - Deep Space -->
+    <color name="gradient_void_start">#000000</color>
+    <color name="gradient_void_center">#1A1A2E</color>
+    <color name="gradient_void_end">#16213E</color>
+    
+    <!-- Aurora Gradient -->
+    <color name="gradient_aurora_start">#00D2FF</color>
+    <color name="gradient_aurora_center">#3A7BD5</color>
+    <color name="gradient_aurora_end">#00D2FF</color>
+    
+    <!-- Fire Gradient -->
+    <color name="gradient_fire_start">#FF416C</color>
+    <color name="gradient_fire_center">#FF4B2B</color>
+    <color name="gradient_fire_end">#FF9068</color>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- HOLOGRAPHIC DISPLAY COLORS                                     -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    
+    <!-- Base Holographic Colors -->
+    <color name="holo_cyan_bright">#00FFFF</color>
+    <color name="holo_cyan_normal">#00B8D4</color>
+    <color name="holo_cyan_dim">#008B8B</color>
+    
+    <color name="holo_pink_bright">#FF00FF</color>
+    <color name="holo_pink_normal">#E040FB</color>
+    <color name="holo_pink_dim">#8B008B</color>
+    
+    <color name="holo_green_bright">#39FF14</color>
+    <color name="holo_green_normal">#76FF03</color>
+    <color name="holo_green_dim">#006400</color>
+    
+    <color name="holo_orange_bright">#FF6600</color>
+    <color name="holo_orange_normal">#FF9100</color>
+    <color name="holo_orange_dim">#8B4500</color>
+    
+    <color name="holo_purple_bright">#BF00FF</color>
+    <color name="holo_purple_normal">#AA00FF</color>
+    <color name="holo_purple_dim">#4B0082</color>
+    
+    <color name="holo_blue_bright">#00D2FF</color>
+    <color name="holo_blue_normal">#2979FF</color>
+    <color name="holo_blue_dim">#0039CB</color>
+    
+    <!-- Holographic Alpha Variants (for glass effects) -->
+    <color name="holo_cyan_90">#E600FFFF</color>
+    <color name="holo_cyan_80">#CC00FFFF</color>
+    <color name="holo_cyan_60">#9900FFFF</color>
+    <color name="holo_cyan_40">#6600FFFF</color>
+    <color name="holo_cyan_20">#3300FFFF</color>
+    <color name="holo_cyan_10">#1A00FFFF</color>
+    
+    <color name="holo_pink_90">#E6FF00FF</color>
+    <color name="holo_pink_80">#CCFF00FF</color>
+    <color name="holo_pink_60">#99FF00FF</color>
+    <color name="holo_pink_40">#66FF00FF</color>
+    <color name="holo_pink_20">#33FF00FF</color>
+    <color name="holo_pink_10">#1AFF00FF</color>
+    
+    <color name="holo_green_90">#E639FF14</color>
+    <color name="holo_green_80">#CC39FF14</color>
+    <color name="holo_green_60">#9939FF14</color>
+    <color name="holo_green_40">#6639FF14</color>
+    <color name="holo_green_20">#3339FF14</color>
+    <color name="holo_green_10">#1A39FF14</color>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- ENERGY SYSTEM (Battery/Power Visualization)                    -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <color name="energy_critical">#FF0000</color>
+    <color name="energy_very_low">#FF1A1A</color>
+    <color name="energy_low">#FF3333</color>
+    <color name="energy_medium">#FFAA00</color>
+    <color name="energy_good">#AAFF00</color>
+    <color name="energy_high">#33FF33</color>
+    <color name="energy_very_high">#1AFF1A</color>
+    <color name="energy_max">#00FFFF</color>
+    <color name="energy_overdrive">#FFFFFF</color>
+    <color name="energy_charging">#00E676</color>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- QUANTUM UI STATES                                              -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <color name="quantum_superposition">#7C4DFF</color>
+    <color name="quantum_entangled">#00E5FF</color>
+    <color name="quantum_collapsed">#FF1744</color>
+    <color name="quantum_wave">#76FF03</color>
+    <color name="quantum_particle">#FFD600</color>
+    <color name="quantum_observed">#FF3D00</color>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- AI ASSISTANT STATES                                            -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <color name="ai_standby">#707080</color>
+    <color name="ai_listening">#00E676</color>
+    <color name="ai_recognizing">#76FF03</color>
+    <color name="ai_thinking">#FFD600</color>
+    <color name="ai_processing">#00B0FF</color>
+    <color name="ai_analyzing">#9D46FF</color>
+    <color name="ai_responding">#7C4DFF</color>
+    <color name="ai_learning">#FF3D00</color>
+    <color name="ai_adapting">#FF9100</color>
+    <color name="ai_error">#FF1744</color>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- NEURAL NETWORK VISUALIZATION                                   -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <color name="neural_node_active">#00FFFF</color>
+    <color name="neural_node_processing">#00B0FF</color>
+    <color name="neural_node_inactive">#3A3A50</color>
+    <color name="neural_node_disabled">#2A2A35</color>
+    
+    <color name="neural_connection_strong">#00FFFF</color>
+    <color name="neural_connection_normal">#00B8D4</color>
+    <color name="neural_connection_weak">#008B8B</color>
+    <color name="neural_connection_inactive">#444455</color>
+    
+    <color name="neural_pulse_fast">#76FF03</color>
+    <color name="neural_pulse_normal">#00E676</color>
+    <color name="neural_pulse_slow">#B2FF59</color>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- GLOW EFFECTS (Neon/Shadow)                                     -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <color name="glow_primary_soft">#1A6200EA</color>
+    <color name="glow_primary_medium">#336200EA</color>
+    <color name="glow_primary_strong">#666200EA</color>
+    <color name="glow_primary_intense">#996200EA</color>
+    
+    <color name="glow_secondary_soft">#1A00B0FF</color>
+    <color name="glow_secondary_medium">#3300B0FF</color>
+    <color name="glow_secondary_strong">#6600B0FF</color>
+    <color name="glow_secondary_intense">#9900B0FF</color>
+    
+    <color name="glow_accent_soft">#1AFF3D00</color>
+    <color name="glow_accent_medium">#33FF3D00</color>
+    <color name="glow_accent_strong">#66FF3D00</color>
+    <color name="glow_accent_intense">#99FF3D00</color>
+    
+    <color name="glow_success">#6600E676</color>
+    <color name="glow_warning">#66FFD600</color>
+    <color name="glow_error">#66FF1744</color>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- SHADOW EFFECTS                                                 -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <color name="shadow_deep">#CC000000</color>
+    <color name="shadow_heavy">#99000000</color>
+    <color name="shadow_medium">#66000000</color>
+    <color name="shadow_light">#33000000</color>
+    <color name="shadow_soft">#1A000000</color>
+    <color name="shadow_ambient">#0D000000</color>
+    <color name="shadow_glow">#1AFFFFFF</color>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- GLASSMORPHISM (Blur Backgrounds)                               -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- Dark Theme Glass -->
+    <color name="glass_dark_90">#E612121A</color>
+    <color name="glass_dark_80">#CC12121A</color>
+    <color name="glass_dark_70">#B312121A</color>
+    <color name="glass_dark_60">#9912121A</color>
+    <color name="glass_dark_50">#8012121A</color>
+    <color name="glass_dark_40">#6612121A</color>
+    <color name="glass_dark_30">#4D12121A</color>
+    <color name="glass_dark_20">#3312121A</color>
+    
+    <!-- Light Theme Glass -->
+    <color name="glass_light_90">#E6FFFFFF</color>
+    <color name="glass_light_80">#CCFFFFFF</color>
+    <color name="glass_light_70">#B3FFFFFF</color>
+    <color name="glass_light_60">#99FFFFFF</color>
+    <color name="glass_light_50">#80FFFFFF</color>
+    <color name="glass_light_40">#66FFFFFF</color>
+    <color name="glass_light_30">#4DFFFFFF</color>
+    <color name="glass_light_20">#33FFFFFF</color>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- BLUR INTENSITIES                                               -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <color name="blur_dark_10">#1A000000</color>
+    <color name="blur_dark_20">#33000000</color>
+    <color name="blur_dark_30">#4D000000</color>
+    <color name="blur_dark_40">#66000000</color>
+    <color name="blur_dark_50">#80000000</color>
+    <color name="blur_dark_60">#99000000</color>
+    <color name="blur_dark_70">#B3000000</color>
+    <color name="blur_dark_80">#CC000000</color>
+    
+    <color name="blur_light_10">#1AFFFFFF</color>
+    <color name="blur_light_20">#33FFFFFF</color>
+    <color name="blur_light_30">#4DFFFFFF</color>
+    <color name="blur_light_40">#66FFFFFF</color>
+    <color name="blur_light_50">#80FFFFFF</color>
+    <color name="blur_light_60">#99FFFFFF</color>
+    <color name="blur_light_70">#B3FFFFFF</color>
+    <color name="blur_light_80">#CCFFFFFF</color>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- SYSTEM UI COLORS                                               -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <color name="status_bar_maxregner">#12121A</color>
+    <color name="navigation_bar_maxregner">#12121A</color>
+    <color name="qs_background_maxregner">#1A1A24</color>
+    <color name="qs_tile_active_maxregner">#6200EA</color>
+    <color name="qs_tile_inactive_maxregner">#222230</color>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- BACKWARD COMPATIBILITY ALIASES                                 -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    
+    <!-- OneUI 9 Compatibility -->
+    <color name="oneui9_primary">@color/maxregner_primary</color>
+    <color name="oneui9_secondary">@color/maxregner_secondary</color>
+    <color name="oneui9_background">@color/maxregner_background</color>
+    <color name="oneui9_surface">@color/maxregner_surface</color>
+    
+    <!-- Glassy AIOS Compatibility -->
+    <color name="glassy_primary">@color/maxregner_primary</color>
+    <color name="glassy_secondary">@color/maxregner_secondary</color>
+    <color name="glassy_accent">@color/maxregner_tertiary</color>
+    <color name="glassy_background">@color/maxregner_background</color>
+    <color name="glassy_surface">@color/maxregner_surface</color>
+    <color name="glassy_glass">@color/glass_dark_60</color>
+    
+    <!-- Standard Android Compatibility -->
+    <color name="primary">@color/maxregner_primary</color>
+    <color name="primary_dark">@color/maxregner_primary_dark</color>
+    <color name="accent">@color/maxregner_secondary</color>
+    <color name="background">@color/maxregner_background</color>
+    <color name="foreground">@color/maxregner_on_background</color>
+    
+    <!-- Samsung Compatibility -->
+    <color name="samsung_primary">@color/maxregner_primary</color>
+    <color name="samsung_accent">@color/maxregner_secondary</color>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- TEXT COLORS (Semantic)                                         -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    
+    <!-- Dark Theme Text -->
+    <color name="text_primary_dark">#F0F0F5</color>
+    <color name="text_secondary_dark">#B0B0C0</color>
+    <color name="text_tertiary_dark">#707080</color>
+    <color name="text_disabled_dark">#505060</color>
+    <color name="text_hint_dark">#404050</color>
+    <color name="text_inverse_dark">#1A1A2E</color>
+    
+    <!-- Light Theme Text -->
+    <color name="text_primary_light">#1A1A2E</color>
+    <color name="text_secondary_light">#4A4A5E</color>
+    <color name="text_tertiary_light">#7A7A8E</color>
+    <color name="text_disabled_light">#AAAAAE</color>
+    <color name="text_hint_light">#BABAC0</color>
+    <color name="text_inverse_light">#F0F0F5</color>
+    
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- SPECIAL EFFECTS                                                -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    
+    <!-- Chromatic Aberration -->
+    <color name="chrome_red">#FF0000</color>
+    <color name="chrome_cyan">#00FFFF</color>
+    <color name="chrome_offset">#33000000</color>
+    
+    <!-- Scan Lines -->
+    <color name="scan_line_bright">#10FFFFFF</color>
+    <color name="scan_line_dark">#05000000</color>
+    
+    <!-- Vignette -->
+    <color name="vignette_center">#00000000</color>
+    <color name="vignette_edge">#CC000000</color>
+    
+    <!-- Film Grain -->
+    <color name="grain_intensity">#08000000</color>
+    
+
+    <!-- ================================================================ -->
+    <!-- MAXREGNEROS GLASSY AIOS COLORS - AUTO INJECTED -->
+    <!-- ================================================================ -->
+    
+    <!-- Glassmorphism Backgrounds -->
+    <color name="maxregner_glass_light_90">#E6FFFFFF</color>
+    <color name="maxregner_glass_light_70">#B3FFFFFF</color>
+    <color name="maxregner_glass_light_50">#80FFFFFF</color>
+    <color name="maxregner_glass_dark_90">#E60A0A0F</color>
+    <color name="maxregner_glass_dark_70">#B30A0A0F</color>
+    <color name="maxregner_glass_dark_50">#800A0A0F</color>
+    
+    <!-- AI Assistant States -->
+    <color name="maxregner_ai_listening">#00E676</color>
+    <color name="maxregner_ai_thinking">#FFD600</color>
+    <color name="maxregner_ai_processing">#00B0FF</color>
+    <color name="maxregner_ai_responding">#7C4DFF</color>
+    <color name="maxregner_ai_learning">#FF3D00</color>
+    
+    <!-- Holographic Colors -->
+    <color name="maxregner_holo_cyan">#00FFFF</color>
+    <color name="maxregner_holo_pink">#FF00FF</color>
+    <color name="maxregner_holo_green">#39FF14</color>
+    <color name="maxregner_holo_purple">#BF00FF</color>
+    <color name="maxregner_holo_orange">#FF6600</color>
+    
+    <!-- Neural Network Colors -->
+    <color name="maxregner_neural_active">#00FFFF</color>
+    <color name="maxregner_neural_inactive">#444455</color>
+    <color name="maxregner_neural_pulse">#76FF03</color>
+    
+</resources>

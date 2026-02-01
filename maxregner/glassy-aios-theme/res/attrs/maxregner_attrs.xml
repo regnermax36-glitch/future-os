@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    MAXREGNEROS - AI-Powered Futuristic Experience
+    Version: 2.0.0 AI Edition | Codename: Quantum
+    Converted: 2026-01-31 19:44:19 | AI Assistant: RegnerAI
+    ================================================================
+    Glassy AIOS UI Enabled | AI Integration Active
+-->
+
+<!--
+    MaxRegnerOS Custom Attributes
+    For futuristic UI components
+-->
+<resources>
+    <!-- MaxRegnerOS Theme Attributes -->
+    <attr name="maxregnerColorPrimary" format="color"/>
+    <attr name="maxregnerColorSecondary" format="color"/>
+    <attr name="maxregnerColorAccent" format="color"/>
+    <attr name="maxregnerColorSurface" format="color"/>
+    <attr name="maxregnerColorBackground" format="color"/>
+    
+    <!-- Glow Effect Attributes -->
+    <attr name="glowColor" format="color"/>
+    <attr name="glowIntensity" format="dimension"/>
+    <attr name="glowEnabled" format="boolean"/>
+    
+    <!-- Holographic Attributes -->
+    <attr name="holographicTint" format="color"/>
+    <attr name="holographicAlpha" format="float"/>
+    <attr name="holographicMode" format="enum">
+        <enum name="standby" value="0"/>
+        <enum name="active" value="1"/>
+        <enum name="alert" value="2"/>
+    </attr>
+    
+    <!-- Animation Attributes -->
+    <attr name="enterAnimation" format="reference"/>
+    <attr name="exitAnimation" format="reference"/>
+    <attr name="quantumDelay" format="integer"/>
+    
+    <!-- AI Component Attributes -->
+    <attr name="aiState" format="enum">
+        <enum name="standby" value="0"/>
+        <enum name="listening" value="1"/>
+        <enum name="thinking" value="2"/>
+        <enum name="processing" value="3"/>
+        <enum name="responding" value="4"/>
+    </attr>
+    
+    <!-- Energy Level Attributes -->
+    <attr name="energyLevel" format="enum">
+        <enum name="critical" value="0"/>
+        <enum name="low" value="1"/>
+        <enum name="medium" value="2"/>
+        <enum name="high" value="3"/>
+        <enum name="max" value="4"/>
+    </attr>
+    
+    <!-- Quantum UI Attributes -->
+    <attr name="quantumState" format="enum">
+        <enum name="superposition" value="0"/>
+        <enum name="collapsed" value="1"/>
+        <enum name="entangled" value="2"/>
+    </attr>
+    
+</resources>

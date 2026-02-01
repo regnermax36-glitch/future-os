@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ================================================================
+    MAXREGNEROS - AI-Powered Futuristic Experience
+    Version: 2.0.0 AI Edition | Codename: Quantum
+    Converted: 2026-01-31 19:44:19 | AI Assistant: RegnerAI
+    ================================================================
+    Glassy AIOS UI Enabled | AI Integration Active
+-->
+
+<!--
+    MaxRegnerOS Dimension System
+    Futuristic spacing and sizing
+-->
+<resources>
+    <!-- ============================================ -->
+    <!-- CORNER RADII - FUTURISTIC SHAPES             -->
+    <!-- ============================================ -->
+    <dimen name="corner_quantum">2dp</dimen>
+    <dimen name="corner_micro">4dp</dimen>
+    <dimen name="corner_mini">6dp</dimen>
+    <dimen name="corner_small">8dp</dimen>
+    <dimen name="corner_medium">12dp</dimen>
+    <dimen name="corner_large">16dp</dimen>
+    <dimen name="corner_xlarge">24dp</dimen>
+    <dimen name="corner_xxlarge">32dp</dimen>
+    <dimen name="corner_pill">1000dp</dimen>
+    <dimen name="corner_orb">50%</dimen>
+    
+    <!-- ============================================ -->
+    <!-- ELEVATION - Z-AXIS DEPTH                     -->
+    <!-- ============================================ -->
+    <dimen name="elevation_ground">0dp</dimen>
+    <dimen name="elevation_sunken">-2dp</dimen>
+    <dimen name="elevation_flat">1dp</dimen>
+    <dimen name="elevation_low">2dp</dimen>
+    <dimen name="elevation_normal">4dp</dimen>
+    <dimen name="elevation_raised">6dp</dimen>
+    <dimen name="elevation_high">8dp</dimen>
+    <dimen name="elevation_higher">12dp</dimen>
+    <dimen name="elevation_floating">16dp</dimen>
+    <dimen name="elevation_orbiting">24dp</dimen>
+    <dimen name="elevation_cosmic">32dp</dimen>
+    
+    <!-- ============================================ -->
+    <!-- GLOW EFFECTS - NEON RADIUS                   -->
+    <!-- ============================================ -->
+    <dimen name="glow_micro">2dp</dimen>
+    <dimen name="glow_small">4dp</dimen>
+    <dimen name="glow_normal">8dp</dimen>
+    <dimen name="glow_medium">12dp</dimen>
+    <dimen name="glow_large">16dp</dimen>
+    <dimen name="glow_xlarge">24dp</dimen>
+    <dimen name="glow_massive">32dp</dimen>
+    <dimen name="glow_extreme">48dp</dimen>
+    
+    <!-- ============================================ -->
+    <!-- SPACING - QUANTUM GRID                       -->
+    <!-- ============================================ -->
+    <dimen name="space_quantum">1dp</dimen>
+    <dimen name="space_micro">2dp</dimen>
+    <dimen name="space_mini">4dp</dimen>
+    <dimen name="space_small">8dp</dimen>
+    <dimen name="space_medium">12dp</dimen>
+    <dimen name="space_normal">16dp</dimen>
+    <dimen name="space_large">24dp</dimen>
+    <dimen name="space_xlarge">32dp</dimen>
+    <dimen name="space_xxlarge">48dp</dimen>
+    <dimen name="space_huge">64dp</dimen>
+    <dimen name="space_massive">96dp</dimen>
+    <dimen name="space_cosmic">128dp</dimen>
+    
+    <!-- ============================================ -->
+    <!-- COMPONENT SIZES                              -->
+    <!-- ============================================ -->
+    <!-- Buttons -->
+    <dimen name="button_height_compact">32dp</dimen>
+    <dimen name="button_height_normal">40dp</dimen>
+    <dimen name="button_height_large">48dp</dimen>
+    <dimen name="button_height_xlarge">56dp</dimen>
+    <dimen name="button_min_width">88dp</dimen>
+    
+    <!-- Cards -->
+    <dimen name="card_radius_small">8dp</dimen>
+    <dimen name="card_radius_normal">12dp</dimen>
+    <dimen name="card_radius_large">16dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="card_margin">8dp</dimen>
+    
+    <!-- Lists -->
+    <dimen name="list_item_height_compact">48dp</dimen>
+    <dimen name="list_item_height_normal">56dp</dimen>
+    <dimen name="list_item_height_large">72dp</dimen>
+    <dimen name="list_item_padding">16dp</dimen>
+    
+    <!-- Icons -->
+    <dimen name="icon_size_micro">12dp</dimen>
+    <dimen name="icon_size_small">16dp</dimen>
+    <dimen name="icon_size_normal">24dp</dimen>
+    <dimen name="icon_size_medium">32dp</dimen>
+    <dimen name="icon_size_large">48dp</dimen>
+    <dimen name="icon_size_xlarge">64dp</dimen>
+    
+    <!-- ============================================ -->
+    <!-- TYPOGRAPHY                                   -->
+    <!-- ============================================ -->
+    <dimen name="text_micro">10sp</dimen>
+    <dimen name="text_caption">12sp</dimen>
+    <dimen name="text_small">14sp</dimen>
+    <dimen name="text_body">16sp</dimen>
+    <dimen name="text_subheading">18sp</dimen>
+    <dimen name="text_heading">20sp</dimen>
+    <dimen name="text_title">24sp</dimen>
+    <dimen name="text_headline">32sp</dimen>
+    <dimen name="text_display">48sp</dimen>
+    <dimen name="text_jumbo">64sp</dimen>
+    
+    <!-- ============================================ -->
+    <!-- BORDER WIDTHS                                -->
+    <!-- ============================================ -->
+    <dimen name="border_thin">0.5dp</dimen>
+    <dimen name="border_normal">1dp</dimen>
+    <dimen name="border_thick">2dp</dimen>
+    <dimen name="border_bold">3dp</dimen>
+    
+    <!-- ============================================ -->
+    <!-- STROKE WIDTHS                                -->
+    <!-- ============================================ -->
+    <dimen name="stroke_hairline">1dp</dimen>
+    <dimen name="stroke_thin">2dp</dimen>
+    <dimen name="stroke_normal">3dp</dimen>
+    <dimen name="stroke_thick">4dp</dimen>
+    
+</resources>
